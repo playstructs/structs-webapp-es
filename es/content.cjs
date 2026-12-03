@@ -24,6 +24,13 @@ const SOURCES = path.join(__dirname, 'sources.json');
 const DRAWN = 'ÁÉÍÓÚÜÑáéíóúüñ¿¡‘’“”–—…ºª°';
 
 const sha256 = file => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+const readJson = file => {
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch {
+    return null;
+  }
+};
 
 /** An English catalogue: `export default {...}`, read without a bundler. */
 function readCatalogue(file) {
@@ -182,6 +189,11 @@ function check(keep = new Set()) {
     for (const [where, english, spanish] of isIndex ? indexTexts(en, es) : texts(en, es)) {
       const problem = textProblem(english, spanish ?? '', {allowSame: keep.has(english)});
       if (problem) report.mismatches.push({file, text: `${name} ${where}`, problem});
+    }
+    // As in the English, an entry's title is its title in index.json.
+    const index = isIndex ? null : readJson(path.join(JOURNAL_ES, 'index.json'));
+    if (index?.titles && es.title !== index.titles[es.id]) {
+      report.mismatches.push({file, text: name, problem: `title ${JSON.stringify(es.title)} differs from index.json's ${JSON.stringify(index.titles[es.id])}`});
     }
     const recorded = sources.journal?.[name];
     if (recorded !== undefined && recorded !== sha256(path.join(JOURNAL_EN, name))) {
