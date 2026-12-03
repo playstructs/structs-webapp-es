@@ -33,7 +33,7 @@ const guild = {
   // RegexPattern::SLUG here (ASCII letters, digits, _ . -).
   telemetry: 'estructs.net',
   // Google Tag Manager container, e.g. 'GTM-XXXXXXX'; empty for none.
-  gtm: '',
+  gtm: 'GTM-K9SXSZ78',
 };
 
 /** The guild.json served at the guild's on-chain endpoint, https://<host>/guild.json. */
