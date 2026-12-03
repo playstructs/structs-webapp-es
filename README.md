@@ -38,7 +38,7 @@ Performance Review name the player's employer.
 |---|---|
 | Guild | `0-20` Burocracia Galáctica, owned by founder player `1-15294` (`structs1r7zwurrjuprdss432khk0km44v8dzws8dw5hvt`, founder label `burogal`) |
 | Primary reactor | `3-18` crptcpchk |
-| Entry substation | `4-31`, fed by allocation `6-83` from the guild's own stake |
+| Entry substation | `4-31`, fed by allocation `6-83` from the guild's own stake; each connected player capped at 7 kW (connection maximum, set 2026-12-03) |
 | Joining | open: join minimum 0, invite bypass permissioned |
 | Endpoint | `https://estructs.net/guild.json` |
 | Sign-up (TSA) | player `1-15295` (`structs12hkv8ayg7cv5fqghn5yqvjl8k4hr4234vv84au`), the host's proxy-join signer: 512 (GuildMembership) on `0-20`, 1024 (SubstationConnection) on `4-31` |
