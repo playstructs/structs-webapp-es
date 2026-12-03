@@ -234,7 +234,7 @@ if (fs.existsSync(STRINGS_DIR) && !filters.length) {
 // Art drawn from upstream's (es/art/): stale once upstream changes what it was drawn from.
 if (!filters.length) {
   const crypto = require('node:crypto');
-  for (const [record, script] of [['banners.json', 'banners.py'], ['fonts.json', 'fonts.py']]) {
+  for (const [record, script] of [['banners.json', 'banners.py'], ['fonts.json', 'fonts.py'], ['loading.json', 'loading.py']]) {
     const recorded = JSON.parse(fs.readFileSync(path.join(__dirname, 'art', record), 'utf8'));
     for (const [file, hash] of Object.entries(recorded)) {
       const upstream = path.join(UPSTREAM_SRC, file);

@@ -11,10 +11,11 @@ it is built. Nothing in the submodule is edited.
 | `public/data/journal/es/` | The Journal (How to Play and Codex) in Spanish, file for file after `public/data/journal/en/` |
 | `patches.cjs` | Changes that are not text: the guild connection, sign-up without a recovery key, the page's language for keyed copy and the Journal, dates, translating struct-type data where it is read |
 | `runtime/` | Loaded before webapp's entry: `__es.t()` with `terms.json` (Spanish for game data from the guild API), `__es.copy` (the `copy/` catalogue), `__es.guild` (the guild's services), `__es.recovery` (moves a recovered player of another guild here) and `__es.account` (sign-up and Download Player) |
-| `public/` | Static files served over webapp's: `es/es.css` and the Spanish letters in `es/fonts/`, the Spanish banner frames in `lottie/`, the guild's badge and logo in `es/img/`, the Journal |
+| `public/` | Static files served over webapp's: `es/es.css` and the Spanish letters in `es/fonts/`, the Spanish banner frames in `lottie/`, the guild's badge and logo in `es/img/`, the connecting animation `img/loading.gif`, the Journal |
 | `art/fonts.py` | Draws those letters on webapp's pixel fonts' grids (needs fonttools, brotli); `fonts.json` records the upstream fonts |
 | `art/banners.py` | Draws the VICTORIA and DERROTA banner frames from webapp's (needs Pillow); `banners.json` records which upstream frames they replace |
 | `art/logo.py` | Draws the guild's badge and logo, after webapp's SN Corp badge (needs Pillow) |
+| `art/loading.py` | Redraws webapp's connecting animation (`img/loading.gif`, shown while logging in) with the guild's "B.G." where it shows SN Corp's "sn.c" (needs Pillow); `loading.json` records the upstream file |
 | `page.cjs` | Renders webapp's Twig pages (`templates/`) to static HTML |
 | `loader.cjs`, `translate.cjs` | Apply `patches.cjs` then `strings/` to each source file webpack reads |
 | `audit.cjs`, `content.cjs` | Report stale entries, English still on screen and translations that don't fit their code; `content.cjs` checks `copy/` and the Journal, and `sources.json` records the English they were translated from |
