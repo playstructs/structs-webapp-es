@@ -1,0 +1,10 @@
+{
+  "id": "codex.structs-military",
+  "title": "Fuerza militar",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Además de ser la mano de obra minera de facto de la galaxia, las Estructuras se han convertido también en una popular fuerza militar privada. Gracias a su extendida reputación de honrar sus contratos, incluso en medio de conflictos internos, muchas especies prefieren contratar a facciones del Conglomerado Structs para cualquier operación defensiva o militar antes que arriesgar la vida de sus propios ciudadanos."
+    }
+  ]
+}

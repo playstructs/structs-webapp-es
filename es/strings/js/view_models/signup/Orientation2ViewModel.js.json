@@ -1,0 +1,10 @@
+{
+  "'SN.Corporation'": "'{{guild}}'",
+  "src=\"/img/logo-snc.gif\"": "src=\"{{badge}}\"",
+  "alt=\"SNC logo\"": "alt=\"Logo de {{guild}}\"",
+  ">WE KNOW BETTER.</h2>": ">{{motto}}</h2>",
+  "`You have been contracted by SN.CORPORATION, a member of the": "`{{guild}}, miembro del",
+  "data-sui-tooltip=\"A loose federation of machine states with the goal of [REDACTED]\"": "data-sui-tooltip=\"Una vaga federación de estados máquina cuyo objetivo es [CENSURADO]\"",
+  ">Structs Conglomerate</a>,": ">Conglomerado Structs</a>,",
+  "to conduct Alpha Matter mining operations in the Milky Way Galaxy.`": "te ha contratado para dirigir operaciones de extracción de Materia Alfa en la galaxia Vía Láctea.`"
+}

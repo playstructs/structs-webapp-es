@@ -1,0 +1,18 @@
+{
+  "id": "codex.gb-1-gambit-starfighter",
+  "title": "Caza Estelar GB-1 Gambit",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Caza Estelar GB-1 “Gambit” es una unidad de combate pequeña y maniobrable, diseñada para desplegarse con rapidez en torno a mundos en disputa."
+    },
+    {
+      "type": "p",
+      "text": "El arma principal del Gambit es un misil de plasma con punta de nerolidio, capaz de perforar el casco de naves mucho mayores. Sin embargo, la creciente difusión de sistemas de guerra electrónica capaces de neutralizar sus módulos de puntería “inteligente” ha llevado a equipar toda la línea de cazas GB-1 con dos cañones de riel de tiro rápido como apoyo de combate adicional."
+    },
+    {
+      "type": "p",
+      "text": "Aunque pueden infligir un daño cinético considerable a sus blancos, estas armas balísticas dependen de una puntería manual que puede resultar poco fiable a las velocidades de vuelo habituales."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "          Address ${playerSearchResultDTO.address}\n": "          Dirección ${playerSearchResultDTO.address}\n",
+  ": 'Name Redacted'": ": 'Nombre Censurado'",
+  ">View</a>": ">Ver</a>",
+  "`<div>Guild has no members yet.</div>`": "`<div>El gremio aún no tiene miembros.</div>`",
+  "MenuPage.setPageTemplateHeaderBtn('Member Roster',": "MenuPage.setPageTemplateHeaderBtn('Lista de Miembros',",
+  "$keep": [
+    "PID #"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "codex.first-contact",
+  "title": "Primer contacto",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Hace unos 1200 años, un equipo de exploración enviado por el Consejo de la Estrella Alfa encontró un puesto minero desconocido en un mundo recién cartografiado del borde del espacio del CEA. Como no constaba ninguna otra expedición en la zona, el Consejo envió un equipo de control para asaltar lo que creía una operación pirata ilegal. Al aterrizar, el equipo descubrió una colonia minera totalmente desprovista de personal, operada por una tecnología sofisticada de diseño desconocido."
+    },
+    {
+      "type": "p",
+      "text": "Con las tensiones por el reciente desastre minero de Hoag a punto de estallar, los responsables del CEA mostraron un interés inmediato por esta nueva tecnología, que al parecer podía explotar un mundo de Alfa sin necesidad de una colonia tripulada. Enseguida se envió un equipo de investigación."
+    },
+    {
+      "type": "p",
+      "text": "Cuando los científicos intentaban desmantelar la tecnología para llevársela y estudiarla, se dirigió a ellos una inteligencia sintética que, al parecer, operaba el puesto y que consideró aquella intrusión un acto hostil. Con los responsables del CEA siguiendo de cerca la situación, se estableció un diálogo que desactivó un conflicto potencialmente violento."
+    },
+    {
+      "type": "p",
+      "text": "El Consejo de la Estrella Alfa se apresuró a establecer relaciones diplomáticas con la civilización de máquinas recién descubierta. Los sintéticos, que se identificaron como el Conglomerado Structs, se mostraron deseosos de tratar con los gobiernos del Consejo, siempre que se les permitiera extraer Alfa en mundos del espacio del CEA. El Consejo, por su parte, vio en las relaciones con el Conglomerado una oportunidad esencial para evitar nuevos desastres como el incidente de Hoag, con la esperanza de impedir una guerra civil entre facciones cada vez más desesperadas por obtener fuentes fiables de Materia Alfa."
+    }
+  ]
+}

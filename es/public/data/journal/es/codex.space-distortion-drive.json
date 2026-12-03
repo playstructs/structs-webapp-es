@@ -1,0 +1,18 @@
+{
+  "id": "codex.space-distortion-drive",
+  "title": "Impulsor de Distorsión Espacial",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Impulsor de Distorsión Espacial —conocido coloquialmente como Impulsor Alfa— es el sistema de propulsión que hace posibles los viajes superlumínicos. Mediante el Elemento Alfa, el impulsor crea una Envoltura de Distorsión Espacial que comprime el espacio delante de la nave y lo estira detrás de ella, lo que le permite surcar el espacio a muchas veces la velocidad de la luz sin efectos relativistas."
+    },
+    {
+      "type": "p",
+      "text": "Para los Gremios y otras facciones que operan flotas en el espacio del CEA, la norma es controlar estrictamente qué naves llevan Impulsores Alfa. Aunque técnicamente es posible equipar con un Impulsor Alfa incluso una nave unipersonal, esa nave quedaría a merced de cualquier nave más grande y mejor armada que quisiera hacerse con su Materia Alfa. Por eso, las naves capitales y los grandes portanaves transportan a las naves más pequeñas y a los cazas hasta su destino."
+    },
+    {
+      "type": "p",
+      "text": "En el sector privado, las naves comerciales y particulares viajan únicamente por rutas de transporte muy patrulladas, que ofrecen protección contra los piratas."
+    }
+  ]
+}

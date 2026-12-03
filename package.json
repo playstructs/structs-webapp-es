@@ -1,0 +1,20 @@
+{
+  "name": "estructs-net",
+  "version": "0.1.0",
+  "private": true,
+  "description": "estructs.net: the structs-webapp game client, built from the structs-webapp submodule (its objectives branch) with its text in Spanish.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "postinstall": "npm --prefix structs-webapp/src ci --no-audit --no-fund",
+    "dev": "webpack serve --mode=development",
+    "build": "webpack --mode=production",
+    "audit:es": "node es/audit.cjs",
+    "test": "node es/audit.cjs --strict",
+    "update:webapp": "git submodule update --remote structs-webapp && npm --prefix structs-webapp/src ci --no-audit --no-fund && npm run audit:es"
+  },
+  "devDependencies": {
+    "webpack": "^5.109.2",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.0"
+  }
+}

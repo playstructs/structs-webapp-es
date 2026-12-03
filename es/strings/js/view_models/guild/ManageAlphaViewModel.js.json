@@ -1,0 +1,17 @@
+{
+  "`Alpha will be removed from your inventory and added to the reactor.`": "`El Alfa saldrá de tu inventario y se añadirá al reactor.`",
+  "`Alpha will be removed from the reactor and put on cooldown.`": "`El Alfa saldrá del reactor y entrará en enfriamiento.`",
+  "The Guild Minimum is ${this.joinInfusionMinimum} Alpha Matter.": "El Mínimo del Gremio es ${this.joinInfusionMinimum} de Materia Alfa.",
+  "? 'Infusing...' : 'Defusing...';": "? 'Infundiendo...' : 'Retirando...';",
+  "'The change continues if you leave this screen.'": "'El cambio continúa aunque salgas de esta pantalla.'",
+  "'Confirmed on chain. The reactor display has not caught up yet; check it again shortly.'": "'Cambio confirmado. La pantalla del reactor aún no se ha actualizado; vuelve a mirar en un momento.'",
+  "MenuPage.setPageTemplateHeaderBtn('Manage Alpha',": "MenuPage.setPageTemplateHeaderBtn('Gestionar Alfa',",
+  "alt=\"alpha reactor\"": "alt=\"Reactor Alfa\"",
+  "'Alpha to infuse',": "'Alfa a infundir',",
+  "'Expected energy supply',": "'Suministro de energía previsto',",
+  "sui-mod-secondary\">Cancel</a>": "sui-mod-secondary\">Cancelar</a>",
+  "sui-mod-primary\">Save Changes</a>": "sui-mod-primary\">Guardar cambios</a>",
+  "$keep": [
+    "[ManageAlpha] reactor state unavailable:"
+  ]
+}

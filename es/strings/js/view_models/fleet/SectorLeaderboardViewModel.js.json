@@ -1,0 +1,16 @@
+{
+  "emptyHTML('No Activity in Sector')": "emptyHTML('Sin actividad en el Sector')",
+  "data-sui-tooltip=\"Influence Points\"": "data-sui-tooltip=\"Puntos de Influencia\"",
+  "this.renderStatRowHTML('Leaderboard Position',": "this.renderStatRowHTML('Posición en la Clasificación',",
+  "this.renderStatRowHTML('Earned from Raids',": "this.renderStatRowHTML('Obtenido en Incursiones',",
+  "this.renderStatRowHTML('KOTH Bonus',": "this.renderStatRowHTML('Bonificación RdC',",
+  "this.renderStatRowHTML('Sector Score',": "this.renderStatRowHTML('Puntuación del Sector',",
+  "this.renderStatRowHTML('Total Event Score',": "this.renderStatRowHTML('Puntuación total',",
+  ">View</a>": ">Ver</a>",
+  "sui-text-header\">Your Performance</div>": "sui-text-header\">Tu desempeño</div>",
+  "sui-text-header\">Guild Leaderboard</div>": "sui-text-header\">Clasificación de Gremios</div>",
+  "sui-text-header\">Player Leaderboard</div>": "sui-text-header\">Clasificación de Jugadores</div>",
+  "$keep": [
+    "Fleet"
+  ]
+}

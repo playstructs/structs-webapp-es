@@ -1,0 +1,9 @@
+{
+  "<html class=\"no-js\" lang=\"en-us\">": "<html class=\"no-js\" lang=\"es\">",
+  "$keep": [
+    "{% block title %}Structs{% endblock %}",
+    "{% block body %}{% endblock %}",
+    "{% block javascripts %}",
+    "{% endblock %}"
+  ]
+}

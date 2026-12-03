@@ -1,0 +1,57 @@
+{
+  "id": "howto.defending-structs",
+  "title": "Defender Estructuras",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Puedes asignar Estructuras de Flota para Defender Estructuras de Flota o Planetarias aliadas. Defender cumple dos funciones:"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-counter-35.png",
+      "width": 32,
+      "text": "Un Defensor intentará un **Contraataque** preventivo cuando una Estructura enemiga tome como Blanco a la unidad que defiende."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-block-36.png",
+      "width": 32,
+      "text": "Si el golpe preventivo no destruye al agresor, el Defensor intentará **Bloquear** el ataque entrante y absorberá el Daño. [[Nota:]] Los Defensores solo pueden Bloquear el Daño dirigido a unidades de su mismo Campo de Batalla."
+    },
+    {
+      "type": "p",
+      "text": "Usa la habilidad Defender para proteger Estructuras clave e incluso acumular varios Contraataques. Selecciona una Estructura para ver a qué unidad defiende y qué unidades la defienden."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defended.png",
+      "width": 32,
+      "text": "Indica que una Estructura está defendida."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender.png",
+      "width": 32,
+      "text": "Indica que una Estructura defiende a otra unidad."
+    },
+    {
+      "type": "p",
+      "text": "[[Ejemplo:]] Tu Tanque y tu Caza de Persecución defienden a tu Lanzador SAM del ataque de un Bombardero Furtivo enemigo."
+    },
+    {
+      "type": "p",
+      "text": "El Caza de Persecución defensor lanza un Contraataque preventivo contra el Bombardero enemigo y le inflige 1 de Daño. Tu Tanque, en cambio, no Contraataca, porque no puede atacar unidades de Aire como el Bombardero Furtivo."
+    },
+    {
+      "type": "p",
+      "text": "El Bombardero atacante sobrevive al golpe preventivo y lanza su ataque contra tu Lanzador SAM. Sin embargo, tu Tanque puede Bloquear el Daño entrante, porque está en el mismo Campo de Batalla que el Lanzador SAM."
+    },
+    {
+      "type": "p",
+      "text": "Por último, el Lanzador SAM lanza su propio Contraataque y le inflige 1 de Daño más al Bombardero Furtivo enemigo."
+    }
+  ]
+}

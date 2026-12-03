@@ -1,0 +1,12 @@
+{
+  "'Unknown OS'": "'SO desconocido'",
+  "\"Chrome Based\"": "\"basado en Chrome\"",
+  "'Unrecognized'": "'no reconocido'",
+  "$keep": [
+    "Edge",
+    "Firefox",
+    "Opera",
+    "Safari",
+    "Samsung"
+  ]
+}

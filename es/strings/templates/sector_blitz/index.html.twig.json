@@ -1,0 +1,8 @@
+{
+  "<html class=\"no-js\" lang=\"en-us\">": "<html class=\"no-js\" lang=\"es\">",
+  "<title>Sector Blitz Leaderboard | Structs</title>": "<title>Clasificación del Blitz Sectorial | Structs</title>",
+  "content=\"Live standings for Sector Blitz, the Structs sector control event.\"": "content=\"Clasificación en vivo del Blitz Sectorial, el evento de control de sectores de Structs.\"",
+  "sui-mod-active\" href=\"{{ path('app_sector_blitz') }}\">Sector Blitz</a>": "sui-mod-active\" href=\"{{ path('app_sector_blitz') }}\">Blitz Sectorial</a>",
+  "href=\"{{ path('app_game') }}\">Play Now</a>": "href=\"{{ path('app_game') }}\">Jugar ahora</a>",
+  "alt=\"3 dots loading animation\"": "alt=\"Animación de carga de tres puntos\""
+}

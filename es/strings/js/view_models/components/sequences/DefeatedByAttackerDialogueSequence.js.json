@@ -1,0 +1,3 @@
+{
+  "`<strong class=\"sui-text-destructive\">Defeat!</strong> Your Planetary Shield was depleted, allowing the enemy to steal <strong class=\"sui-text-destructive\">${this.alphaOreLost} Alpha Ore</strong>.`": "`<strong class=\"sui-text-destructive\">¡Derrota!</strong> Tu Escudo Planetario se agotó y el enemigo robó <strong class=\"sui-text-destructive\">${this.alphaOreLost} de Mineral Alfa</strong>.`"
+}

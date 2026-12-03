@@ -1,0 +1,30 @@
+{
+  "id": "codex.hoag-incident",
+  "title": "El incidente de Hoag",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "En 2098, una sonda de espacio profundo detectó grandes yacimientos de Mineral Alfa en el sistema Hoag. Tras un intenso debate sobre los derechos de extracción, se estableció una operación conjunta entre especies dirigida por el Consejo. En los treinta años siguientes, el sistema Hoag pasó de ser un puesto minero industrial a un próspero centro comercial, con colonias en cada uno de sus cuatro mundos."
+    },
+    {
+      "type": "p",
+      "text": "En 3029, una eyección de masa coronal de la estrella Hoag barrió el sistema. Aunque la normativa del CEA exige sistemas de seguridad redundantes contra los efectos de las tormentas solares, Alpha Service Standard, la corporación contratada para operar las instalaciones mineras de Hoag, había eludido esas normas para ahorrar costes."
+    },
+    {
+      "type": "p",
+      "text": "Los apagones y fallos tecnológicos resultantes provocaron trastornos generalizados en todo el sistema. Mientras los técnicos de la corporación se afanaban por restablecer las operaciones, un láser de corte de Hoag-2 se reinició de forma incorrecta. El láser, mal calibrado, cortó un yacimiento de Mineral Alfa inestable y desencadenó un enorme desgarro Alfa."
+    },
+    {
+      "type": "p",
+      "text": "El desgarro partió Hoag-2 por la mitad al instante, derramando más Mineral al espacio y provocando nuevos desgarros. Mientras los campos de distorsión superpuestos se propagaban por el sistema, Hoag-1 y Hoag-3 fueron arrastrados a un pozo de espacio comprimido a gran velocidad y colisionaron. Hoag-4 sufrió una súbita expansión del espacio, seguida de una contracción, y quedó violentamente despedazado."
+    },
+    {
+      "type": "p",
+      "text": "El balance final fue de dos mil millones de vidas perdidas entre varias especies del Consejo. Los únicos supervivientes conocidos fueron Ero Moruk, director ejecutivo de ASS, y la tripulación de su yate corporativo, que habían evacuado el sistema en las horas transcurridas entre la detección del fenómeno solar y su primer impacto."
+    },
+    {
+      "type": "p",
+      "text": "La indignación pública tras el incidente de Hoag llevó a aprobar numerosas normas. Aunque pasarían tres décadas hasta que se prohibiera definitivamente la presencia de formas de vida sintientes en los mundos sembrados de Alfa, la mayoría de los historiadores señalan la destrucción de Hoag como el factor más importante de la posterior reforma de la extracción de Materia Alfa en el espacio del CEA."
+    }
+  ]
+}

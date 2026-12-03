@@ -1,0 +1,23 @@
+{
+  "alt=\"alpha reactor\"": "alt=\"Reactor Alfa\"",
+  "sui-text-secondary\">ALPHA MATTER</div>": "sui-text-secondary\">MATERIA ALFA</div>",
+  "<div class=\"sui-text-hint\">Alpha Infused</div>": "<div class=\"sui-text-hint\">Alfa infundido</div>",
+  "'Alpha infused with the guild',": "'Alfa infundido en el gremio',",
+  "                      Cooldown\n": "                      Enfriamiento\n",
+  "data-sui-tooltip=\"When removed from a Reactor, Alpha Matter must cool down before use.\"": "data-sui-tooltip=\"Al salir de un Reactor, la Materia Alfa debe enfriarse antes de usarse.\"",
+  "'Alpha removed from the reactor that must cooldown before reuse',": "'Alfa retirado del reactor que debe enfriarse antes de reutilizarse',",
+  "sui-text-secondary\">ENERGY</div>": "sui-text-secondary\">ENERGÍA</div>",
+  "<div class=\"sui-text-hint\">Total Supply</div>": "<div class=\"sui-text-hint\">Suministro total</div>",
+  "'Expected supply of power',": "'Suministro de potencia previsto',",
+  ">Manage Alpha</a>": ">Gestionar Alfa</a>",
+  "sui-text-header\">Reactor Details</div>": "sui-text-header\">Detalles del Reactor</div>",
+  "                  Guild Minimum\n": "                  Mínimo del Gremio\n",
+  "data-sui-tooltip=\"The minimum Alpha Matter that must be infused for Guild Membership.\"": "data-sui-tooltip=\"La Materia Alfa mínima que hay que infundir para ser miembro del Gremio.\"",
+  "'Minimum alpha required to join guild',": "'Alfa mínimo para unirse al gremio',",
+  "                  Reactor Efficiency\n": "                  Eficiencia del Reactor\n",
+  "data-sui-tooltip=\"The amount of Energy supplied for each additional Alpha Matter infused.\"": "data-sui-tooltip=\"La Energía suministrada por cada unidad adicional de Materia Alfa infundida.\"",
+  "                  Commission\n": "                  Comisión\n",
+  "data-sui-tooltip=\"The percentage of Energy taken by the guild.\"": "data-sui-tooltip=\"El porcentaje de Energía que se queda el gremio.\"",
+  "'The guild\\'s cut',": "'La parte del gremio',",
+  "MenuPage.setPageTemplateHeaderBtn('Alpha Reactor',": "MenuPage.setPageTemplateHeaderBtn('Reactor Alfa',"
+}

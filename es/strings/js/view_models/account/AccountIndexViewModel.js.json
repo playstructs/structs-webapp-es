@@ -1,0 +1,14 @@
+{
+  "<div class=\"sui-text-header\">Signing Paused</div>": "<div class=\"sui-text-header\">Envío de órdenes en pausa</div>",
+  "This browser has saved transaction records it cannot read, so new transactions are paused.\n                Setting them aside keeps a copy and resumes signing. A set-aside transaction may already\n                have been sent, so check your balances before repeating an action.": "Este navegador tiene órdenes guardadas que no puede leer, así que las órdenes nuevas están en pausa.\n                Apartarlas guarda una copia y reanuda el envío. Puede que una orden apartada ya\n                se haya enviado, así que revisa tus recursos antes de repetir una acción.",
+  "sui-mod-destructive\">Set Aside and Continue</button>": "sui-mod-destructive\">Apartar y continuar</button>",
+  "MenuPage.setPageTemplateHeaderBtn('Account');": "MenuPage.setPageTemplateHeaderBtn('Cuenta');",
+  "<span class=\"sui-text-header\">Profile</span>": "<span class=\"sui-text-header\">Perfil</span>",
+  "<span class=\"sui-text-header\">Transfers</span>": "<span class=\"sui-text-header\">Transferencias</span>",
+  "<span class=\"sui-text-header\">Devices</span>": "<span class=\"sui-text-header\">Dispositivos</span>",
+  "\">${addressCount} Devices Active</div>": "\">Dispositivos activos: ${addressCount}</div>",
+  "<span class=\"sui-text-header\">Combat Tutorial</span>": "<span class=\"sui-text-header\">Entrenamiento de Combate</span>",
+  "$keep": [
+    "PID #"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "codex.raids-and-alpha-base-defense",
+  "title": "Incursiones y defensa de Bases Alfa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Pese a los esfuerzos coordinados de las grandes especies del CEA por frenar la piratería interestelar, las incursiones siguen siendo gajes del oficio en el espacio fronterizo."
+    },
+    {
+      "type": "p",
+      "text": "Aunque se ha intentado en numerosas ocasiones atacar directamente a la cúpula pirata centralizada, ha resultado difícil causar un daño real a unas facciones de asaltantes dispersas —y a menudo nómadas—. El espionaje corporativo y político ha frustrado aún más estos esfuerzos: algunos actores por lo demás legítimos patrocinan en secreto la acción pirata, o incluso realizan incursiones ellos mismos con flotas sin distintivos."
+    },
+    {
+      "type": "p",
+      "text": "Como resultado, la mayoría de los operadores se han centrado en la defensa de sus puestos y en la mitigación de pérdidas. Por eso, las Bases Alfa suelen contar con varias capas de defensa. En primera línea se encuentra la omnipresente flota de combate de Estructuras, formada por avanzadas máquinas militares capaces de repeler a la mayoría de las fuerzas piratas."
+    },
+    {
+      "type": "p",
+      "text": "La segunda capa de defensa son las instalaciones de almacenamiento de Mineral: búnkeres reforzados, diseñados especialmente para resistir los intentos de abrir brecha el tiempo suficiente para que lleguen refuerzos de sistemas cercanos. Aunque en teoría es posible abrir una brecha rápida en un búnker de mineral moderno mediante un ataque orbital, la explosión resultante podría alterar el Mineral almacenado y provocar un catastrófico desgarro Alfa."
+    },
+    {
+      "type": "p",
+      "text": "Estas consideraciones han vuelto el asalto directo a las instalaciones de Mineral prácticamente inviable. Así, el vector de ataque preferido es ahora electrónico. Los piratas capaces de vulnerar los sistemas informáticos de una Base Alfa pueden abrir brecha en los almacenes sin riesgo de desgarros, y antes de que lleguen los refuerzos de la flota."
+    },
+    {
+      "type": "p",
+      "text": "Por ello, la última capa de defensa es la Nave de Mando ST-21 “Spearpoint” del Conglomerado Structs. Además de sus funciones administrativas y de combate como buque insignia, la Spearpoint alberga el paquete de guerra electrónica más sofisticado del espacio del CEA, creado expresamente para proteger las operaciones de extracción de intrusiones electrónicas. En la práctica, una Spearpoint en posición vuelve impenetrables las reservas de Mineral Alfa."
+    },
+    {
+      "type": "p",
+      "text": "Con estas defensas en pie, toda incursión exitosa requiere un ataque en dos fases: primero, las fuerzas piratas deben atravesar la flota de bloqueo para atacar directamente a la Spearpoint defensora. Una vez destruida la Nave de Mando, la Base Alfa defensora queda expuesta a la intrusión electrónica y pueden comenzar los intentos de brecha. En esta fase, el éxito o el fracaso de la incursión depende de que los piratas logren completar la intrusión y huir con el Mineral robado antes de que lleguen los refuerzos."
+    }
+  ]
+}

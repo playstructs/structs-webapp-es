@@ -1,0 +1,33 @@
+{
+  "objectives.panel.title": "Objetivos",
+  "objectives.panel.dismiss": "Descartar",
+  "objectives.category.performance-review": "Evaluación de Desempeño",
+  "objectives.cheatsheet.title": "Objetivo de Desempeño",
+
+  "ticker.alpha-ore": "+{n} Mineral Alfa",
+  "ticker.alpha-matter": "+{n} Materia Alfa",
+  "ticker.deployed": "Desplegada",
+  "ticker.objectives-updated": "Objetivos actualizados",
+  "ticker.unlocked-howto": "Cómo Jugar: {title}",
+  "ticker.unlocked-codex": "Códice: {title}",
+  "ticker.unlocked-feature": "Desbloqueado: {name}",
+
+  "journal.title": "Diario",
+  "journal.codex": "Códice",
+  "journal.howto": "Cómo Jugar",
+  "journal.performance-review": "Evaluación de Desempeño",
+  "journal.unread": "Sin leer: {n}",
+  "journal.new": "[NUEVO]",
+  "journal.entry": "Entrada",
+  "journal.details": "Detalles",
+  "journal.data": "Datos",
+  "journal.subtitle.planetary-struct": "Estructura Planetaria",
+  "journal.subtitle.fleet-struct": "Estructura de Flota",
+  "journal.section.basics": "Conceptos básicos",
+  "journal.section.combat-fundamentals": "Fundamentos de combate",
+  "journal.section.raids": "Incursiones",
+  "journal.section.galactic-history": "Historia galáctica",
+  "journal.section.science-technology": "Ciencia y tecnología",
+  "journal.section.structs-conglomerate": "Conglomerado Structs",
+  "journal.section.struct-variants": "Variantes de Estructura"
+}

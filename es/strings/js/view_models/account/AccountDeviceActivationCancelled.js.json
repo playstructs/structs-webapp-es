@@ -1,0 +1,7 @@
+{
+  "MenuPage.setPageTemplateHeaderBtn('Activate New Device');": "MenuPage.setPageTemplateHeaderBtn('Nuevo dispositivo');",
+  "sui-mod-primary\">Return to Account</button>": "sui-mod-primary\">Volver a la cuenta</button>",
+  "? 'Activation Failed' : 'Activation Cancelled'}": "? 'Activación fallida' : 'Activación cancelada'}",
+  "? 'The approval did not go through, so the new device has not been activated. Nothing on your account has changed.'": "? 'La aprobación no se completó, así que el nuevo dispositivo no se activó. Nada cambió en tu cuenta.'",
+  ": 'The new device has not been activated.'}": ": 'El nuevo dispositivo no se activó.'}"
+}

@@ -1,0 +1,10 @@
+{
+  "'FLEET',": "'FLOTA',",
+  "'GUILD',": "'GREMIO',",
+  "Member Roster": "Lista de Miembros",
+  "'JOURNAL',": "'DIARIO',",
+  "'Settings'": "'Ajustes'",
+  "$keep": [
+    "Structs"
+  ]
+}

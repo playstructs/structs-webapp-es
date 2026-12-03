@@ -1,0 +1,18 @@
+{
+  "id": "codex.sk-4-skylight-frigate",
+  "title": "Fragata SK-4 Skylight",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La Fragata de clase SK-4 “Skylight” es un popular buque de combate de superioridad espacial, llamado así por su característica cúpula de sensores frontal."
+    },
+    {
+      "type": "p",
+      "text": "Equipada con misiles RPTR y un sofisticado sistema de puntería de largo alcance, la clase SK-4 puede atacar desde la órbita blancos aéreos y espaciales."
+    },
+    {
+      "type": "p",
+      "text": "El casco exterior color tierra de la Fragata y sus módulos de propulsión cilíndricos han llevado a algunos comentaristas de la red a ponerle pintorescos apodos inspirados en populares bebidas con cafeína."
+    }
+  ]
+}

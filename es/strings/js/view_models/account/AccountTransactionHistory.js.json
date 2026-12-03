@@ -1,0 +1,10 @@
+{
+  "              Transaction #${transaction.id}\n": "              Transferencia #${transaction.id}\n",
+  "<span class=\"sui-badge sui-mod-default\">Completed</span>": "<span class=\"sui-badge sui-mod-default\">Completada</span>",
+  ">View</a>": ">Ver</a>",
+  "`<div>No confirmed alpha transactions yet.</div>`": "`<div>Aún no hay transferencias de alfa confirmadas.</div>`",
+  "MenuPage.setPageTemplateHeaderBtn('Transaction History',": "MenuPage.setPageTemplateHeaderBtn('Historial',",
+  "$keep": [
+    "Account"
+  ]
+}

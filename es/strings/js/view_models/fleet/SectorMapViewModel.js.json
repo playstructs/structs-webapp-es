@@ -1,0 +1,8 @@
+{
+  "<span class=\"sui-text-header\">Select Sector</span>": "<span class=\"sui-text-header\">Elige un Sector</span>",
+  "data-sui-tooltip=\"Scroll, Click-and-Drag or swipe to navigate the map.\"": "data-sui-tooltip=\"Desplázate, haz clic y arrastra o desliza para moverte por el mapa.\"",
+  "data-sui-tooltip=\"The guild currently controlling this sector.\"": "data-sui-tooltip=\"El gremio que controla este sector ahora.\"",
+  "sui-mod-primary\">Scan Sector</a>": "sui-mod-primary\">Escanear Sector</a>",
+  "MenuPage.setPageTemplateHeaderBtn('Sector Map',": "MenuPage.setPageTemplateHeaderBtn('Mapa de Sectores',",
+  "alt=\"Map of the contested sectors\"": "alt=\"Mapa de los sectores en disputa\""
+}

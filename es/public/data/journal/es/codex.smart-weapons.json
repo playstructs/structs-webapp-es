@@ -1,0 +1,18 @@
+{
+  "id": "codex.smart-weapons",
+  "title": "Armas Inteligentes",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Las municiones autoguiadas modernas, conocidas informalmente como “Armas Inteligentes”, son una clase de armamento ofensivo que combina diversas capacidades integradas para mejorar su rendimiento en el campo de batalla."
+    },
+    {
+      "type": "p",
+      "text": "Las Armas Inteligentes suelen contar con propulsión propia, por lo que viajan a menor velocidad que los proyectiles balísticos lanzados por aceleradores de masa. Sin embargo, sus sofisticadas tecnologías de guiado les permiten adaptarse en pleno vuelo a las posiciones enemigas y a los cambios en el campo de batalla. Además, estas municiones suelen incorporar contramedidas diseñadas para burlar los Escudos Cinéticos, lo que les permite alcanzar blancos protegidos contra el fuego balístico."
+    },
+    {
+      "type": "p",
+      "text": "Pese a su sofisticación, las Armas Inteligentes no son infalibles. Sus sistemas informáticos son vulnerables a la guerra electrónica, y muchos fabricantes del Conglomerado ofrecen paquetes de equipo diseñados para hackear los sistemas de la munición entrante. Esto ha generado un ciclo de revisiones de hardware y software que beneficia sobre todo a los fabricantes de armas, quienes ahora venden el software de las Armas Inteligentes y las actualizaciones de “Interferencia de Señal” mediante un costoso modelo de suscripción."
+    }
+  ]
+}

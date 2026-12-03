@@ -1,0 +1,15 @@
+{
+  "class=\"sui-screen-info\">Executing</div>": "class=\"sui-screen-info\">En ejecución</div>",
+  "const header = ambitOrTileLabel.toUpperCase();": "const header = __es.t(ambitOrTileLabel.toUpperCase());",
+  "title=\"Deploy\"": "title=\"Desplegar\"",
+  "alt=\"panel switch\"": "alt=\"Cambiar panel\"",
+  "prompt: 'Select Target',": "prompt: 'Elige un Blanco',",
+  "prompt: 'Select Tile',": "prompt: 'Elige una Casilla',",
+  "prompt: 'Select Struct',": "prompt: 'Elige una Estructura',",
+  "|| 'Primary Weapon'}": "|| 'Arma Principal'}",
+  "|| 'Secondary Weapon'}": "|| 'Arma Secundaria'}",
+  "title=\"Stealth Mode\"": "title=\"Modo Sigilo\"",
+  "title=\"Move\"": "title=\"Mover\"",
+  "title=\"Defend\"": "title=\"Defender\"",
+  "title=\"Consume Alpha\"": "title=\"Consumir Alfa\""
+}

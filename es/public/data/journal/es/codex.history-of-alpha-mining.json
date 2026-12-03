@@ -1,0 +1,18 @@
+{
+  "id": "codex.history-of-alpha-mining",
+  "title": "Historia de la extracción de Alfa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Debido a la naturaleza peligrosa de la Materia Alfa, la extracción de Alfa tiene una historia sangrienta y destructiva en toda la galaxia. Durante generaciones, el Consejo de la Estrella Alfa luchó por mantener la paz entre sus razas miembro, mientras las facciones se enzarzaban en amargos conflictos por los recursos de Alfa. Numerosos mundos se perdieron por accidentes mineros catastróficos o por sabotajes deliberados."
+    },
+    {
+      "type": "p",
+      "text": "Hace unos mil años, la política galáctica llegó a un punto de ruptura cuando un accidente catastrófico en una explotación minera conjunta dirigida por el Consejo provocó la pérdida de todo el Sistema Hoag y unos dos mil millones de víctimas entre las razas del Consejo. Este desastre, el último de una larga serie ligada a la extracción, unido a la entonces reciente llegada del Conglomerado Structs a la escena galáctica, llevó a aprobar una legislación, polémica aún hoy, que prohíbe colonizar mundos con yacimientos de Alfa conocidos y que, en la práctica, obliga a que todas las explotaciones mineras funcionen sin tripulación."
+    },
+    {
+      "type": "p",
+      "text": "Como el Consejo de la Estrella Alfa no las reconoce como formas de vida sintientes, las Estructuras se convirtieron pronto en la mano de obra preferida para la extracción de Alfa en toda la galaxia, con una eficacia muy superior a la de los primeros intentos de minería automatizada o remota de otras razas."
+    }
+  ]
+}

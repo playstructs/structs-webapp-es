@@ -1,0 +1,11 @@
+{
+  "<span>Display Recovery Key</span>": "<span>Mostrar Clave de Recuperación</span>",
+  "'Create Recovery Key',": "'Crear Clave de Recuperación',",
+  "<div>Write down your 12-word Recovery Key and keep it in a safe place. You will need this Key to recover your account if you log out or clear your browser cache.</div>": "<div>Anota tu Clave de Recuperación de 12 palabras y guárdala en un lugar seguro. La necesitarás para recuperar tu cuenta si cierras sesión o borras la caché del navegador.</div>",
+  ">Learn More About Recovery Keys</a>": ">Más sobre las Claves de Recuperación</a>",
+  "`I've Written It Down`": "`Ya la anoté`",
+  "'Confirm Recovery Key',": "'Confirmar Clave de Recuperación',",
+  ">Incorrect Recovery Key</span>": ">Clave de Recuperación incorrecta</span>",
+  "<div>Please review the exact spelling and order of your 12-word Recovery Key below, then try again.</div>": "<div>Revisa abajo la ortografía exacta y el orden de tu Clave de Recuperación de 12 palabras e inténtalo de nuevo.</div>",
+  "`Try Again`": "`Reintentar`"
+}

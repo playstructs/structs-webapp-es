@@ -1,0 +1,18 @@
+{
+  "id": "codex.ls-0-laser-sword-ore-extractor",
+  "title": "Extractor de Mineral LS-0 Laser Sword",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Módulo de Extracción Planetaria LS-0 “Laser Sword” es una instalación especializada en la extracción de mineral y la Estructura clave de toda Base Alfa moderna."
+    },
+    {
+      "type": "p",
+      "text": "La extracción de Mineral Alfa en bruto es la etapa más peligrosa en la obtención de Materia Alfa. El mineral expuesto por accidente al calor y la energía del proceso de corte puede volverse inestable con facilidad, con resultados catastróficos."
+    },
+    {
+      "type": "p",
+      "text": "En este aspecto, el historial operativo del LS-0 supera con creces al de instalaciones de extracción comparables diseñadas por otras especies del CEA. Esto se atribuye a la inteligencia de Estructura instalada, capaz de supervisar y ajustar el rendimiento del Extractor con una velocidad y una precisión muy superiores a las de cualquier otro operador."
+    }
+  ]
+}

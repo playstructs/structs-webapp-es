@@ -1,0 +1,6 @@
+{
+  "return RaidTarget.isRaidable(target) ? 'Raid' : 'View';": "return RaidTarget.isRaidable(target) ? 'Asaltar' : 'Ver';",
+  "sui-mod-destructive\">Under Attack</span>": "sui-mod-destructive\">Bajo Ataque</span>",
+  "sui-mod-default\">Fleet Away</span>": "sui-mod-default\">En Misión</span>",
+  "sui-mod-warning\">On Station</span>": "sui-mod-warning\">En Posición</span>"
+}

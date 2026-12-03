@@ -1,0 +1,9 @@
+{
+  "location = `[Primary Device]<br>${location}`;": "location = `[Dispositivo principal]<br>${location}`;",
+  "deviceInfoList.push('This Device');": "deviceInfoList.push('Este dispositivo');",
+  "deviceInfoList.push(`${userAgent.getBrowser()} Browser`);": "deviceInfoList.push(`Navegador ${userAgent.getBrowser()}`);",
+  "deviceInfoList.push(`Last Activity: ${lastActivity}`);": "deviceInfoList.push(`Última actividad: ${lastActivity}`);",
+  ">Manage</a>": ">Gestionar</a>",
+  "        'Devices',\n": "        'Dispositivos',\n",
+  "sui-mod-primary\">Activate New Device</button>": "sui-mod-primary\">Activar nuevo dispositivo</button>"
+}

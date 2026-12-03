@@ -1,0 +1,6 @@
+{
+  "MenuPage.setPageTemplateHeaderBtn('Activate New Device');": "MenuPage.setPageTemplateHeaderBtn('Nuevo dispositivo');",
+  "alt=\"3 dots loading animation\"": "alt=\"animación de carga de 3 puntos\"",
+  "Activating device<br>": "Activando dispositivo<br>",
+  "<span class=\"sui-text-warning\">Do not close this screen.</span>": "<span class=\"sui-text-warning\">No cierres esta pantalla.</span>"
+}

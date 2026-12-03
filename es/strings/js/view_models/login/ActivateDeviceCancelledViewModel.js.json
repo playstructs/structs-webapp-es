@@ -1,0 +1,8 @@
+{
+  "'Activate Device'": "'Activar dispositivo'",
+  "Activation Cancelled": "Activación cancelada",
+  "<div>This device has not been logged in.</div>": "<div>No se inició sesión en este dispositivo.</div>",
+  ">Try Again</button>": ">Reintentar</button>",
+  "Log In With Recovery Key": "Entrar con Clave de Recuperación",
+  "'<div>Your logged-in device denied this request, or could not approve it.</div>'": "'<div>Tu dispositivo con sesión iniciada rechazó esta solicitud o no pudo aprobarla.</div>'"
+}

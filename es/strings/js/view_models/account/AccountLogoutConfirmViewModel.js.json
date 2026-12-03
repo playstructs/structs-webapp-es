@@ -1,0 +1,10 @@
+{
+  "view.headerBtnLabel = 'Log Out';": "view.headerBtnLabel = 'Cerrar sesión';",
+  "view.messageHeaderText = 'Log out of this device?';": "view.messageHeaderText = '¿Cerrar sesión en este dispositivo?';",
+  "This device's key will be removed from this browser. To play here again you will need your": "La clave de este dispositivo se eliminará de este navegador. Para volver a jugar aquí necesitarás tu",
+  "data-sui-tooltip=\"The words you saved when you created your account.\"": "data-sui-tooltip=\"Las palabras que guardaste al crear tu cuenta.\"",
+  ">Recovery Key</a>": ">Clave de Recuperación</a>",
+  "or approval from another device.": "o la aprobación de otro dispositivo.",
+  "view.confirmBtn1Label = 'Stay Logged In';": "view.confirmBtn1Label = 'Mantener sesión';",
+  "view.confirmBtn2Label = 'Log Out';": "view.confirmBtn2Label = 'Cerrar sesión';"
+}

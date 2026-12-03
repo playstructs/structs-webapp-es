@@ -1,0 +1,14 @@
+{
+  "id": "codex.hs-5-homestead-continental-power-plant",
+  "title": "Central Eléctrica Continental HS-5 Homestead",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Prima mayor del Generador de Campo MG-4, la Central Eléctrica Continental HS-5 “Homestead” es un Generador de Materia Alfa de mayor escala y más eficiente."
+    },
+    {
+      "type": "p",
+      "text": "Los generadores de la serie Homestead suelen instalarse en mundos bien protegidos que se preparan para ser futuras colonias. Sin embargo, pese al riesgo que suponen los piratas, la HS-5 se despliega a veces en el espacio fronterizo para cubrir necesidades energéticas especialmente exigentes."
+    }
+  ]
+}

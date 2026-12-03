@@ -1,0 +1,10 @@
+{
+  "data-sui-tooltip=\"Influence Points\"": "data-sui-tooltip=\"Puntos de Influencia\"",
+  ": 'View';": ": 'Ver';",
+  "`<div>No results found. Please try a different search term.</div>`": "`<div>No se encontraron resultados. Prueba con otra búsqueda.</div>`",
+  "MenuPage.setPageTemplateHeaderBtn('Scan Results',": "MenuPage.setPageTemplateHeaderBtn('Resultados del Escaneo',",
+  "$keep": [
+    "PID #",
+    "Fleet"
+  ]
+}

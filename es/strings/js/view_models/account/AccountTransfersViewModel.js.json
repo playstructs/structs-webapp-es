@@ -1,0 +1,5 @@
+{
+  "<span class=\"sui-text-header\">Send Alpha</span>": "<span class=\"sui-text-header\">Enviar Alfa</span>",
+  "<span class=\"sui-text-header\">Transaction History</span>": "<span class=\"sui-text-header\">Historial</span>",
+  "MenuPage.setPageTemplateHeaderBtn('Transfers',": "MenuPage.setPageTemplateHeaderBtn('Transferencias',"
+}

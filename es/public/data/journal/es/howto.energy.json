@@ -1,0 +1,37 @@
+{
+  "id": "howto.energy",
+  "title": "Energía",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-info.png",
+      "width": 108,
+      "side": "right",
+      "text": "Todas las Estructuras necesitan **Energía** para funcionar. Si no tienes Energía suficiente para abastecer a tus Estructuras, tus fuerzas quedarán inutilizadas hasta que corrijas el déficit. Puedes ver tu **Consumo y Suministro de Energía** actuales en la esquina superior izquierda de la pantalla."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/guild-icon.png",
+      "width": 24,
+      "text": "Cada Gremio suministra Energía a sus miembros. La cantidad varía según la oferta, la demanda y otros factores."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "Los jugadores pueden infundir Materia Alfa en el Reactor de su Gremio para aumentar directamente su propio Suministro de Energía."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/generator.png",
+      "width": 24,
+      "text": "Los jugadores también pueden construir **Generadores**, que consumen Materia Alfa para aumentar el Suministro de Energía."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-switch.png",
+      "width": 36,
+      "text": "Controla el Consumo de Energía **desactivando** las Estructuras cuando no las uses."
+    }
+  ]
+}

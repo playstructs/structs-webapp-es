@@ -1,0 +1,7 @@
+{
+  "alt=\"3 dots loading animation\"": "alt=\"Animación de carga de tres puntos\"",
+  "? 'Event Results'": "? 'Resultados del Evento'",
+  ": `<span id=\"${this.remainingId}\">${SectorBlitzFormat.remaining(this.sectorBlitzManager.getMsRemaining())}</span> Remaining`;": ": `Restante: <span id=\"${this.remainingId}\">${SectorBlitzFormat.remaining(this.sectorBlitzManager.getMsRemaining())}</span>`;",
+  "<span class=\"sui-text-header\">Event Rules</span>": "<span class=\"sui-text-header\">Reglas del Evento</span>",
+  "<div class=\"sector-blitz-empty\">Sector data is currently unavailable.</div>": "<div class=\"sector-blitz-empty\">Los datos de los Sectores no están disponibles por ahora.</div>"
+}

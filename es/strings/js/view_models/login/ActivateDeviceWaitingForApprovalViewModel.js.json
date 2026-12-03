@@ -1,0 +1,9 @@
+{
+  "'Activate Device'": "'Activar dispositivo'",
+  "alt=\"3 dots loading animation\"": "alt=\"animación de carga de 3 puntos\"",
+  "<span>Please review and confirm the activation request on your logged-in device.</span>": "<span>Revisa y confirma la solicitud de activación en tu dispositivo con sesión iniciada.</span>",
+  ">Do not close this screen.</span>": ">No cierres esta pantalla.</span>",
+  ">DEVICE SEAL</div>": ">SELLO DEL DISPOSITIVO</div>",
+  "data-sui-tooltip=\"Ensure this matches the new device's seal on your other device.\"": "data-sui-tooltip=\"Comprueba que coincida con el sello del nuevo dispositivo que ves en tu otro dispositivo.\"",
+  ">What's this?</a>": ">¿Qué es esto?</a>"
+}

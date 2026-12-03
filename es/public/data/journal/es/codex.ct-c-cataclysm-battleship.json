@@ -1,0 +1,26 @@
+{
+  "id": "codex.ct-c-cataclysm-battleship",
+  "title": "Acorazado CT-C Cataclysm",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Acorazado de clase CT-C “Cataclysm” es la Estructura de combate más grande y avanzada que fabrica actualmente la Nave de Mando ST-21."
+    },
+    {
+      "type": "p",
+      "text": "El Cataclysm es el último modelo de una veterana línea de productos de las Estructuras. Durante muchos años, los mundos clientes consideraron que un buque de guerra fuertemente armado era un gasto innecesario para la mayoría de las colonias mineras. Sin embargo, la escalada constante de la actividad pirata y de los casos de espionaje ha mantenido año tras año la demanda del Cataclysm y de sus predecesores."
+    },
+    {
+      "type": "p",
+      "text": "Con un Cañón Acelerador de Masas T70 “Skypiercer” como arma principal, el Cataclysm puede atacar con precisión unidades y campamentos enemigos tanto en la superficie como en órbita, lo que lo convierte en una respuesta eficaz ante muy diversas situaciones de combate."
+    },
+    {
+      "type": "p",
+      "text": "Aunque bombardear desde la órbita un planeta con yacimientos de Mineral Alfa se considera un crimen de guerra, los asaltantes criminales siguen empleando el Acorazado CT-C en sus operaciones. Si bien el CT-C es más que capaz de lanzar a la superficie un proyectil con una fuerza de impacto equivalente a la de un arma nuclear, en los bombardeos planetarios debe limitar considerablemente la velocidad de sus proyectiles para no desencadenar reacciones catastróficas de distorsión espacial en los yacimientos de Mineral Alfa."
+    },
+    {
+      "type": "p",
+      "text": "En el plano defensivo, el CT-C cuenta además con un sofisticado sistema de guerra electrónica, capaz de neutralizar muchas de las armas “inteligentes” más extendidas."
+    }
+  ]
+}

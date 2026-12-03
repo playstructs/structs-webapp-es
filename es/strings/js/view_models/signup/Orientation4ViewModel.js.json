@@ -1,0 +1,10 @@
+{
+  "'SN.Corporation'": "'{{guild}}'",
+  ">Hoag System</span>": ">Sistema Hoag</span>",
+  "`Improper handling of Alpha Matter during the Hoag Incident resulted in": "`La manipulación indebida de Materia Alfa durante el Incidente Hoag provocó una",
+  "data-sui-tooltip=\"SN.CORP accepts no responsibility for employees obliterated by Alpha Matter Space Distortion Fields.\"": "data-sui-tooltip=\"{{guild}} no se hace responsable del personal obliterado por Campos de Distorsión Espacial de Materia Alfa.\"",
+  ">catastrophic loss of life.</a>`": ">pérdida catastrófica de vidas.</a>`",
+  "$keep": [
+    "Trydor,"
+  ]
+}

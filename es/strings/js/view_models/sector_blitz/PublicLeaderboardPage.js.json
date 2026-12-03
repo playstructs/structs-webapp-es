@@ -1,0 +1,20 @@
+{
+  "public-leaderboard-title\">Event Leaderboard</h1>": "public-leaderboard-title\">Clasificación del Evento</h1>",
+  "public-leaderboard-title\">${SectorBlitzFormat.sectorLabel(this.sector)} Leaderboard</h1>": "public-leaderboard-title\">Clasificación del ${SectorBlitzFormat.sectorLabel(this.sector)}</h1>",
+  "return 'N/A';": "return 'N/D';",
+  "emptyHTML('Sector data is currently unavailable.')": "emptyHTML('Los datos de los Sectores no están disponibles por ahora.')",
+  "isResults ? 'Event Results' :": "isResults ? 'Resultados del Evento' :",
+  "`${this.remainingText(summary)} Remaining`": "`Restante: ${this.remainingText(summary)}`",
+  "`${SectorBlitzFormat.sectorLabel(this.sector)} Statistics`": "`Estadísticas del ${SectorBlitzFormat.sectorLabel(this.sector)}`",
+  "public-leaderboard-play-btn\">Play Now</a>": "public-leaderboard-play-btn\">Jugar ahora</a>",
+  "emptyHTML('Currently unavailable')": "emptyHTML('No disponible por ahora')",
+  "this.listCardHTML('Top Guilds',": "this.listCardHTML('Mejores Gremios',",
+  "this.listCardHTML('Top Players',": "this.listCardHTML('Mejores Jugadores',",
+  "row), 'No Activity'));": "row), 'Sin actividad'));",
+  "public-battle-spectate-btn\">Spectate</a>": "public-battle-spectate-btn\">Mirar</a>",
+  "this.listCardHTML('Current Battles',": "this.listCardHTML('Batallas en curso',",
+  "'No Battles in Progress'));": "'No hay batallas en curso'));",
+  "$keep": [
+    "Structs"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "codex.sq-11-squall-pursuit-fighter",
+  "title": "Caza de Persecución SQ-11 Squall",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Caza de Persecución SQ-11, apodado “Squall” por las inteligencias que lo pilotan, es una Estructura de combate aire-aire atmosférico."
+    },
+    {
+      "type": "p",
+      "text": "La función principal del SQ-11 es lograr la superioridad aérea y crear oportunidades tácticas para aeronaves de ataque especializadas como el Bombardero Furtivo RT-4."
+    },
+    {
+      "type": "p",
+      "text": "Los cazas Squall cuentan con un sistema de guerra electrónica que los protege de las Armas Inteligentes, lo que los convierte en una molestia constante para las aeronaves enemigas que dependen en gran medida de estos sistemas de armas guiadas."
+    }
+  ]
+}

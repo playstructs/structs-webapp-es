@@ -1,0 +1,24 @@
+{
+  "id": "howto.fleet-structs",
+  "title": "Estructuras de Flota",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/tank-icon.png",
+      "width": 32,
+      "text": "Las **Estructuras de Flota** son máquinas de combate, como Tanques y Acorazados, que forman tu Flota."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/fleet.png",
+      "width": 36,
+      "text": "Las Estructuras de Flota se despliegan en **Casillas de Flota**. Selecciona una casilla para ver qué Estructuras puedes desplegar en ella."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "Cuando tu **Nave de Mando** sale de un planeta o parte a una Incursión, tu Flota va con ella. Las Estructuras Planetarias se quedan atrás."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "MenuPage.setPageTemplateHeaderBtn('Activate New Device');": "MenuPage.setPageTemplateHeaderBtn('Nuevo dispositivo');",
+  "            Device Approved\n": "            Dispositivo aprobado\n",
+  "<div>The new device has been activated.</div>": "<div>El nuevo dispositivo se activó.</div>",
+  "sui-mod-primary\">Return to Account</button>": "sui-mod-primary\">Volver a la cuenta</button>"
+}

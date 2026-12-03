@@ -1,0 +1,39 @@
+{
+  "id": "howto.weapon-types",
+  "title": "Tipos de Armas",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Las armas de las Estructuras son de dos tipos:"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/ballistic-weapon.png",
+      "width": 24,
+      "text": "**Armas Balísticas**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/smart-weapon.png",
+      "width": 24,
+      "text": "**Armas Inteligentes**"
+    },
+    {
+      "type": "p",
+      "text": "Algunas Estructuras tienen **Habilidades Defensivas** que anulan ciertos tipos de ataque. Presta atención a los Tipos de Armas para evitar errores costosos."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/signal-jamming-example.png",
+      "width": 128,
+      "side": "right",
+      "text": "[[Ejemplo:]] Atacas a un Acorazado enemigo con un **Arma Inteligente.** El Acorazado enemigo se defiende con la habilidad **Interferencia de Señal** y evita el Daño."
+    }
+  ]
+}

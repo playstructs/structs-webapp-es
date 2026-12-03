@@ -1,0 +1,14 @@
+{
+  "id": "codex.pre-alpha-species",
+  "title": "Especies pre-Alfa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Consejo de la Estrella Alfa vigila de cerca a toda especie descubierta que no haya demostrado la capacidad de aprovechar la Materia Alfa de forma segura. Estas especies suelen hallarse en sistemas sin Mineral Alfa —o en sistemas habitados cuyo Mineral Alfa se encuentra en un mundo aún deshabitado—; dichos sistemas se declaran zonas de exclusión de vuelo, y el Consejo de la Estrella Alfa regula estrictamente el contacto con estas razas."
+    },
+    {
+      "type": "p",
+      "text": "El contacto con culturas pre-Alfa se considera excepcionalmente peligroso, ya que el encuentro de una cultura relativamente primitiva con Mineral Alfa en bruto puede tener consecuencias catastróficas. Por ello, la entrada de estas especies en la sociedad galáctica no es un asunto menor, y depende por completo del Consejo de la Estrella Alfa."
+    }
+  ]
+}

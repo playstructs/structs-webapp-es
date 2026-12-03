@@ -1,0 +1,14 @@
+{
+  "'A slow Ninja presentation'": "'Una presentación de Slow Ninja'",
+  "'Thousands of years ago, the inhabitants of the Milky Way discovered a dangerously unstable new element -- Alpha Matter, the fuel of galactic civilization.'": "'Hace miles de años, los habitantes de la Vía Láctea descubrieron un nuevo elemento peligrosamente inestable: la Materia Alfa, el combustible de la civilización galáctica.'",
+  "'In 3029, a catastrophic Alpha mining accident obliterated the Hoag star system, extinguishing 2 billion souls. The galaxy teetered on the brink of civil war.'": "'En 3029, un catastrófico accidente de extracción de Alfa arrasó el Sistema Hoag y se llevó 2,000 millones de almas. La galaxia quedó al borde de la guerra civil.'",
+  "'The Alpha Star Council decreed only Structs, mysterious machines of unknown origin, could be trusted to mine Alpha Matter.'": "'El Consejo de la Estrella Alfa decretó que solo las Estructuras, misteriosas máquinas de origen desconocido, eran de fiar para extraer Materia Alfa.'",
+  "'The year is 402X.'": "'Corre el año 402X.'",
+  "'Alpha-seeded Worlds controlled by Structs:'": "'Mundos sembrados de Alfa en manos de Estructuras:'",
+  "'Alpha-seeded Worlds controlled by Organics:'": "'Mundos sembrados de Alfa en manos de Orgánicos:'",
+  ">Play Me</a>": ">Reproducir</a>",
+  "Press <span class=\"tutorial-highlight\">ENTER</span> to Skip": "Pulsa <span class=\"tutorial-highlight\">ENTER</span> para saltar",
+  "$keep": [
+    "ENTER"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "NAME: 'Sector Blitz',": "NAME: 'Blitz Sectorial',",
+  "$keep": [
+    "Sector 044",
+    "Sector 127",
+    "Sector 999"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "seq.arrival.1": "Salto FTL completado. La Flota ha llegado a {planet}.",
+  "seq.arrival.2": "Estableciendo enlace de retransmisión...",
+  "seq.arrival.3": "**Alerta:** Llamada prioritaria",
+  "seq.arrival.4": "Los escaneos muestran que {planet} tiene yacimientos de Mineral Alfa listos para explotar. Tendrás que establecer una **Base Alfa**.",
+  "seq.arrival.5": "Tu Nave de Mando ya está en posición. La Nave de Mando te permite desplegar Estructuras en el planeta.",
+  "seq.arrival.6": "Despliega [[Estructuras Planetarias]] para obtener recursos y reforzar tus defensas.",
+  "seq.arrival.7": "Despliega [[Estructuras de Flota]] para defender tu base o lanzar incursiones contra tus enemigos.",
+
+  "seq.intro.1": "**Aviso:** Debido a un reciente aumento de infracciones contractuales, todo el personal de {{guild}} debe completar una [[Evaluación de Desempeño]] obligatoria.",
+  "seq.intro.2": "La evaluación es una emocionante oportunidad de demostrar que sigues aportando valor a {{guild}} mediante el cumplimiento de **Objetivos de Desempeño**.",
+
+  "seq.journal-intro.1": "Has desbloqueado nuevas entradas del **Diario**. Puedes consultar el Diario desde el Menú Principal.",
+  "seq.journal-intro.2": "Para acceder al **Menú Principal**, selecciona tu Retrato.",
+
+  "briefing.planetary-beacon.title": "Baliza Planetaria",
+  "briefing.planetary-beacon.text": "Permite desplegar Estructuras Planetarias.",
+  "briefing.alpha-base": "Base Alfa",
+  "briefing.sn-corporation": "{{guild}}",
+  "briefing.battleground.space": "Espacio",
+  "briefing.battleground.air": "Aire",
+  "briefing.battleground.land": "Tierra",
+  "briefing.battleground.water": "Agua"
+}

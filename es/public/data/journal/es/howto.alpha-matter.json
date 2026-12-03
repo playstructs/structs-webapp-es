@@ -1,0 +1,31 @@
+{
+  "id": "howto.alpha-matter",
+  "title": "Materia Alfa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La Materia Alfa es el combustible de la civilización galáctica: impulsa los viajes más rápidos que la luz, los ejércitos y mundos enteros. Conseguir Materia Alfa es la clave para expandir tu poder y tu influencia. El Mineral Alfa en bruto es peligrosamente inestable, así que debe refinarse en Materia Alfa estable antes de poder usarse."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/undiscovered-ore.png",
+      "width": 36,
+      "text": "Cada planeta que visitas contiene **Mineral sin Descubrir** listo para que lo explotes. Usa un **Extractor** para extraerlo del planeta."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "Una vez extraídas, las reservas de **Mineral Alfa** en bruto se almacenan en tu Base Alfa. Los Asaltantes pueden robar el Mineral Alfa, así que debes protegerlo."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "Una vez procesado en una **Refinería**, el Mineral se convierte en **Materia Alfa** utilizable. La Materia Alfa está a salvo de los Asaltantes y no se puede robar."
+    }
+  ]
+}

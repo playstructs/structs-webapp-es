@@ -1,0 +1,8 @@
+{
+  "\"This device doesn't have permission to change the display name. Sign in on a device with management permissions to update it.\"": "\"Este dispositivo no tiene permiso para cambiar el nombre de usuario. Inicia sesión en un dispositivo con Gestión de Dispositivos para cambiarlo.\"",
+  "'Change Display Name',": "'Cambiar nombre',",
+  "\"Name must be 3\\u201320 characters and only include letters, numbers, '-' and '_'.\"": "\"El nombre debe tener 3\\u201320 caracteres y solo puede incluir letras, números, '-' y '_'.\"",
+  "<span>Display Name</span>": "<span>Nombre de usuario</span>",
+  "placeholder=\"Type your new display name\"": "placeholder=\"Escribe tu nuevo nombre de usuario\"",
+  "sui-mod-disabled\" disabled>Submit</button>": "sui-mod-disabled\" disabled>Enviar</button>"
+}

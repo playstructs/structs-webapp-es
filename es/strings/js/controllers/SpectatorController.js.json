@@ -1,0 +1,17 @@
+{
+  "title: 'Spectating',": "title: 'Observando',",
+  "message: 'Connecting to the battle...',": "message: 'Conectando a la batalla...',",
+  "'This battle could not be loaded. It may have just ended. Try again from the Event Leaderboard.'": "'No se pudo cargar esta batalla. Puede que acabe de terminar. Vuelve a intentarlo desde la Clasificación del Evento.'",
+  "'This battle is over. Pick another from Current Battles on the Event Leaderboard.'": "'Esta batalla terminó. Elige otra en Batallas en Curso, en la Clasificación del Evento.'",
+  "'Sector Blitz is not running right now, so there are no battles to watch.'": "'El Blitz Sectorial no está en curso ahora, así que no hay batallas que ver.'",
+  "|| 'The defender')": "|| 'El defensor')",
+  "|| 'The attacker')": "|| 'El asaltante')",
+  "`${attacker} won the raid.`": "`${attacker} ganó la incursión.`",
+  "`${defender} defended the planet.`": "`${defender} defendió el planeta.`",
+  "`${attacker} retreated. ${defender} keeps the planet.`": "`${attacker} se retiró. ${defender} conserva el planeta.`",
+  "`${defender}'s planet was demilitarized.`": "`El planeta de ${defender} fue desmilitarizado.`",
+  "`Battle over. ${messages[detail?.status] ?? ''}`": "`Fin de la batalla. ${messages[detail?.status] ?? ''}`",
+  "$keep": [
+    "Spectator"
+  ]
+}

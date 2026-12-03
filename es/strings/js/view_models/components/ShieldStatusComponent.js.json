@@ -1,0 +1,8 @@
+{
+  "'Secure'": "'Seguro'",
+  "?? 'N/A';": "?? 'N/D';",
+  "alt=\"${status}\"": "alt=\"${__es.t(status)}\"",
+  "$keep": [
+    "Vulnerable"
+  ]
+}

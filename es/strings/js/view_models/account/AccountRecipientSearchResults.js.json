@@ -1,0 +1,11 @@
+{
+  "          Address ${playerSearchResultDTO.address}\n": "          Dirección ${playerSearchResultDTO.address}\n",
+  ": 'Name Redacted'": ": 'Nombre Censurado'",
+  ">View</a>": ">Ver</a>",
+  "<div>No results found. Please try a different search term.</div>": "<div>No se encontraron resultados. Prueba con otro término de búsqueda.</div>",
+  "<div>Showing the first 25 results. Try narrowing your search for better results.</div>": "<div>Se muestran los primeros 25 resultados. Afina tu búsqueda para obtener mejores resultados.</div>",
+  "MenuPage.setPageTemplateHeaderBtn('Search Results',": "MenuPage.setPageTemplateHeaderBtn('Resultados',",
+  "$keep": [
+    "PID #"
+  ]
+}

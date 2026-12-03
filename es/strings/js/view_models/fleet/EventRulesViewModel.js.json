@@ -1,0 +1,18 @@
+{
+  "'Multiple Raids by members of your Guild against the same planet do not earn additional points.'": "'Varias Incursiones de miembros de tu Gremio contra el mismo planeta no suman puntos extra.'",
+  "'Awarded for each planet your Guild was the last to successfully Raid at contest end.'": "'Se otorga por cada planeta en el que tu Gremio hizo la última Incursión exitosa al cierre del evento.'",
+  "'Your points earned in this sector.'": "'Tus puntos obtenidos en este sector.'",
+  "'Your points earned across all sectors.'": "'Tus puntos obtenidos en todos los sectores.'",
+  "${SectorBlitzFormat.escape(points)} IP</div>": "${SectorBlitzFormat.escape(points)} PI</div>",
+  "MenuPage.setPageTemplateHeaderBtn('Event Rules',": "MenuPage.setPageTemplateHeaderBtn('Reglas del Evento',",
+  "${SECTOR_BLITZ.NAME} is a time-limited event where Guilds compete to acquire": "El ${SECTOR_BLITZ.NAME} es un evento por tiempo limitado en el que los Gremios compiten por obtener",
+  "<span class=\"sui-text-warning\">Influence Points</span>\n                across galactic sectors.": "<span class=\"sui-text-warning\">Puntos de Influencia</span>\n                en los sectores galácticos.",
+  "<span>Launch at least 1 Raid to qualify.</span>": "<span>Lanza al menos 1 Incursión para clasificar.</span>",
+  "<span>Earn points for each unique rival planet successfully Raided by your Guild.</span>": "<span>Gana puntos por cada planeta rival distinto que tu Gremio asalte con éxito.</span>",
+  "<span>The Guild with the most points in a sector controls that sector.</span>": "<span>El Gremio con más puntos en un sector controla ese sector.</span>",
+  "<span>The Guild that controls the most sectors when the event ends wins the ${SECTOR_BLITZ.NAME}.</span>": "<span>El Gremio que controle más sectores al terminar el evento gana el ${SECTOR_BLITZ.NAME}.</span>",
+  "<span class=\"sui-text-warning\">TIP:</span> Use the \"SCAN\" button on the Fleet Menu to find opponents.": "<span class=\"sui-text-warning\">CONSEJO:</span> Usa el botón “ESCANEAR” del Menú de Flota para encontrar rivales.",
+  "sui-text-header\">Scoring</div>": "sui-text-header\">Puntuación</div>",
+  "this.renderScoringRowHTML('Win an Offensive Raid',": "this.renderScoringRowHTML('Ganar una Incursión Ofensiva',",
+  "this.renderScoringRowHTML('King of the Hill Bonus',": "this.renderScoringRowHTML('Bonificación Rey de la Colina',"
+}

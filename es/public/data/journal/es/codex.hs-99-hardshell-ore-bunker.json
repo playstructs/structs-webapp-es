@@ -1,0 +1,18 @@
+{
+  "id": "codex.hs-99-hardshell-ore-bunker",
+  "title": "Búnker de Mineral HS-99 Hardshell",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Búnker Subterráneo de Defensa de Mineral HS-99 es una Estructura de protección diseñada en respuesta a la escalada de la actividad pirata en el espacio del CEA."
+    },
+    {
+      "type": "p",
+      "text": "Comercializado como “Hardshell”, el HS-99 es un búnker subterráneo blindado para almacenar Mineral Alfa en bruto. Gestionada por una inteligencia de Estructura a bordo, la instalación controla minuciosamente sus condiciones interiores y reacciona a los factores externos para que el volátil Mineral permanezca inalterado, incluso en pleno combate."
+    },
+    {
+      "type": "p",
+      "text": "El HS-99 dispone de una red ferroviaria subterránea que lo conecta con el Extractor LS-0 y la Refinería Alfa GR-3. Así, el Mineral puede trasladarse por todo el complejo para su almacenamiento y refinado sin exponerse a peligros externos ni a robos durante el transporte."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "howto.raids-offense",
+  "title": "Incursiones: Ataque",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Puedes lanzar una Incursión en cualquier momento desde el Menú de Flota. Usa las Incursiones para robar Mineral Alfa a los jugadores enemigos."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/fleet.png",
+      "width": 36,
+      "text": "Durante una Incursión, tu Flota viaja a un planeta enemigo y deja tu propia Base Alfa **sin defensa**."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "Todo el **Mineral Alfa** del inventario enemigo es vulnerable a las Incursiones."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "Defiende tu **Nave de Mando**. Si la destruyen, pierdes la batalla y te retiras con las manos vacías."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-shield-health.png",
+      "width": 36,
+      "text": "Destruye la Nave de Mando enemiga para empezar a abrir una **Brecha** en sus **Defensas Planetarias**. Cuando la cuenta regresiva llegue a cero, ganarás la batalla y te harás con el Mineral enemigo."
+    },
+    {
+      "type": "p",
+      "text": "Durante una incursión, el Mineral enemigo está protegido por su **Nave de Mando** y sus **Defensas Planetarias**. ¡Destruye la Nave de Mando enemiga! Solo se puede abrir una brecha en las Defensas Planetarias cuando no hay ninguna Nave de Mando en posición."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-secure.png",
+      "width": 72,
+      "text": "Mientras la Nave de Mando enemiga esté en posición, sus Defensas Planetarias están Seguras y no se puede abrir una brecha en ellas."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-vulnerable.png",
+      "width": 72,
+      "text": "Si la Nave de Mando enemiga está en misión o ha sido destruida, sus defensas quedan **vulnerables**."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-breach.png",
+      "width": 72,
+      "text": "Cuando las defensas enemigas están vulnerables, tus fuerzas empiezan a abrir una Brecha automáticamente. Cuando la cuenta regresiva llegue a cero, ¡robarás el Mineral enemigo!"
+    }
+  ]
+}

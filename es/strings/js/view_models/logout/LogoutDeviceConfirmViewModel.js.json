@@ -1,0 +1,9 @@
+{
+  "data-sui-tooltip=\"The words you saved when you created your account.\"": "data-sui-tooltip=\"Las palabras que guardaste al crear tu cuenta.\"",
+  ">Recovery Key</a>`;": ">Clave de Recuperación</a>`;",
+  "view.messageHeaderText = 'Log out of this device?';": "view.messageHeaderText = '¿Cerrar sesión en este dispositivo?';",
+  "This device's key will be removed from this browser. To play here again you will need your": "La clave de este dispositivo se eliminará de este navegador. Para volver a jugar aquí necesitarás tu",
+  "view.messageHeaderText = 'Log out this device?';": "view.messageHeaderText = '¿Desconectar este dispositivo?';",
+  "It will lose access to your account. To play on it again you will need your": "Perderá el acceso a tu cuenta. Para volver a jugar en él necesitarás tu",
+  "or approval from another device.": "o la aprobación de otro dispositivo."
+}

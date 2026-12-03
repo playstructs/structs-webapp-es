@@ -1,0 +1,22 @@
+{
+  "id": "codex.alpha-matter-and-the-black-market",
+  "title": "La Materia Alfa y el mercado negro",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La escasez de Materia Alfa, la estricta regulación gubernamental y el coste relativamente alto de contratar al Conglomerado Structs para las operaciones de extracción son algunos de los factores que garantizan que la demanda de Materia Alfa supere con creces a la oferta. Esa demanda ha dado lugar a un floreciente mercado negro, donde facciones criminales y saboteadores corporativos buscan hacerse con Materia Alfa por vías clandestinas."
+    },
+    {
+      "type": "p",
+      "text": "La mayoría de los Gremios de buena reputación dedicados a la extracción graban números de serie únicos a nivel molecular en sus reservas de Materia Alfa, como parte del propio proceso de refinado. Aunque es posible borrar estos identificadores, en la práctica pocos piratas cuentan con el equipo y los conocimientos necesarios para hacerlo."
+    },
+    {
+      "type": "p",
+      "text": "Por este motivo, la mayor parte de las adquisiciones ilícitas de Alfa se centran en el Mineral en bruto, mucho más difícil de rastrear. Los piratas vigilan en secreto las regiones inexploradas en busca de Bases Alfa con grandes reservas de Mineral pendientes de refinar, que puedan convertirse en blanco de sus incursiones."
+    },
+    {
+      "type": "p",
+      "text": "Los robos o recuperaciones de Materia Alfa refinada siguen produciéndose, sobre todo a costa de naves de transporte ligeramente armadas que necesitan Materia Alfa para alimentar sus impulsores superlumínicos. Sin embargo, los robos a gran escala se han reducido drásticamente, ya que la mayoría de las facciones transmiten la energía mediante la tecnología de Relés Alfa, lo que concentra casi todas las reservas de Materia Alfa en mundos fuertemente fortificados."
+    }
+  ]
+}

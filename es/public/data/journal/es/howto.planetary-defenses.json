@@ -1,0 +1,35 @@
+{
+  "id": "howto.planetary-defenses",
+  "title": "Defensas Planetarias",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Las **Defensas Planetarias** son los sistemas defensivos automáticos de una Base Alfa y la última línea de defensa contra los **Asaltantes**. Ciertas Estructuras Planetarias refuerzan las Defensas Planetarias, que se debilitan cuando esas Estructuras son destruidas. Cuanto más fuertes son las defensas, más tardan los Asaltantes en abrir una **brecha**."
+    },
+    {
+      "type": "p",
+      "text": "Una Nave de Mando en posición potencia las Defensas Planetarias. Mientras haya una Nave de Mando presente, las Defensas Planetarias están **seguras** y no se puede abrir una brecha en ellas. Sin la Nave de Mando, las defensas quedan **vulnerables** a los intentos de hackeo de los Asaltantes. Cuando se completa una brecha, la batalla termina y los Asaltantes victoriosos se llevan todo el **Mineral Alfa** disponible."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-secure.png",
+      "width": 72,
+      "text": "Cuando hay una Nave de Mando en posición, las Defensas Planetarias están **seguras** y no se puede abrir una brecha en ellas."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/breach-underway.png",
+      "width": 72,
+      "text": "Si la Nave de Mando es destruida o está en misión, las Defensas Planetarias quedan **vulnerables**."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-vulnerable.png",
+      "width": 72,
+      "text": "Si hay Asaltantes presentes cuando las Defensas Planetarias están vulnerables, comenzará automáticamente una **brecha**. Aparecerá una cuenta regresiva con el tiempo estimado que falta para que la brecha tenga éxito."
+    }
+  ]
+}

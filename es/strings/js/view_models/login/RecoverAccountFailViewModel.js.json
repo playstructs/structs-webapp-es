@@ -1,0 +1,7 @@
+{
+  "'Recover Account'": "'Recuperar cuenta'",
+  "Invalid Recovery Key": "Clave de Recuperación no válida",
+  "<div>The Recovery Key provided did not match any known account. Please ensure each word is spelled correctly and is entered in the correct order.</div>": "<div>La Clave de Recuperación no coincide con ninguna cuenta conocida. Comprueba que cada palabra esté bien escrita y en el orden correcto.</div>",
+  ">Try Again</button>": ">Reintentar</button>",
+  "Log In From Another Device": "Entrar desde otro dispositivo"
+}

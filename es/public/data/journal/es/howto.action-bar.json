@@ -1,0 +1,39 @@
+{
+  "id": "howto.action-bar",
+  "title": "Barra de Acciones",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Desde la **Barra de Acciones** puedes obtener más información sobre una casilla o una Estructura, y también dar órdenes. Selecciona una casilla para expandir la Barra de Acciones."
+    },
+    {
+      "type": "image",
+      "src": "/img/journal/action-bar.png",
+      "width": 296,
+      "alt": "",
+      "align": "center"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defensive-button.png",
+      "width": 44,
+      "text": "Los **Botones de Acción** te permiten desplegar Estructuras o darles órdenes. Mantén pulsado cualquier botón para ver información sobre esa acción o habilidad."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/properties-screen.png",
+      "width": 88,
+      "side": "right",
+      "text": "La **Pantalla de Propiedades** muestra información sobre una Estructura, como su estado o sus habilidades pasivas. Mantén pulsado un icono para ver información sobre él."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-switch.png",
+      "width": 36,
+      "text": "El **Interruptor de Encendido** activa o desactiva una Estructura. Las Estructuras desactivadas no consumen Energía."
+    }
+  ]
+}

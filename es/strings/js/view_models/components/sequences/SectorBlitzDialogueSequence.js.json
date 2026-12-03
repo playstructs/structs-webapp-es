@@ -1,0 +1,16 @@
+{
+  "highlight('Priority Alert:')} Rival factions have launched a series of Raids against our assets in an effort to destabilize key ": "highlight('Alerta prioritaria:')} Facciones rivales han lanzado una serie de Incursiones contra nuestros activos para desestabilizar ",
+  "highlight('Galactic Sectors')}.`": "highlight('Sectores Galácticos')} clave.`",
+  "`This cannot go unanswered. You are being re-tasked to ": "`Esto no puede quedar sin respuesta. Se te reasigna a la ",
+  "highlight('Operation: Sector Blitz')}.`": "highlight('Operación Blitz Sectorial')}.`",
+  "`Your objective is to secure our influence in each Sector by launching ": "`Tu misión es asegurar nuestra influencia en cada Sector lanzando ",
+  "highlight('Raids')} against rival factions.`": "highlight('Incursiones')} contra facciones rivales.`",
+  "`You can launch Raids and track our progress from the ": "`Puedes lanzar Incursiones y seguir nuestro progreso desde el ",
+  "highlight('Fleet Menu')}. Click your Profile Picture to access the menu.`": "highlight('Menú de Flota')}. Haz clic en tu foto de perfil para abrir el menú.`",
+  "numbers.length === 2 ? 'sectors' : 'sector'": "numbers.length > 1 ? 'los sectores' : 'el sector'",
+  " used the opportunity to establish a firm grasp on key galactic sectors, securing ${sectorList(winner.sectors)}.": " aprovechó la oportunidad para afianzar su control sobre sectores galácticos clave y aseguró ${sectorList(winner.sectors)}.",
+  " secured ${sectorList(other.sectors)}": " aseguró ${sectorList(other.sectors)}",
+  " used the opportunity to establish a firm grasp on galactic ${sectorList(first.sectors)} while ${SectorBlitzFormat.list(otherClauses)}.": " aprovechó la oportunidad para afianzar su control sobre ${sectorList(first.sectors)}, mientras que ${SectorBlitzFormat.list(otherClauses)}.",
+  "highlight('Update:')} Operation: Sector Blitz has ended. Activity in the disputed systems is returning to normal.`": "highlight('Actualización:')} La Operación Blitz Sectorial ha terminado. La actividad en los sistemas en disputa vuelve a la normalidad.`",
+  "'A complete report can be viewed in the Fleet Menu.'": "'Puedes ver el informe completo en el Menú de Flota.'"
+}

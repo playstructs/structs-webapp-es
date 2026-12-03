@@ -1,0 +1,6 @@
+{
+  "view.messageHeaderText = 'IMPORTANT';": "view.messageHeaderText = 'IMPORTANTE';",
+  ">Recovery Key.</a>": ">Clave de Recuperación.</a>",
+  "This is the only device that can manage your devices. ${wording.ifLoggedOut}, you will be unable to activate new devices without using your": "Este es el único dispositivo que puede gestionar tus dispositivos. ${wording.ifLoggedOut}, no podrás activar dispositivos nuevos sin usar tu",
+  "data-sui-tooltip=\"The words you saved when you created your account.\"": "data-sui-tooltip=\"Las palabras que guardaste al crear tu cuenta.\""
+}

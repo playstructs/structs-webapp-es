@@ -1,0 +1,10 @@
+{
+  "'Activation Code is invalid or has expired.'": "'El código de activación no es válido o caducó.'",
+  "'Activate Device'": "'Activar dispositivo'",
+  "<div>To receive an activation code, go to <span class=\"sui-text-secondary\">Account > Devices</span> on any logged in device.</div>": "<div>Para recibir un código de activación, ve a <span class=\"sui-text-secondary\">Cuenta > Dispositivos</span> en cualquier dispositivo con sesión iniciada.</div>",
+  "<span>Activation Code</span>": "<span>Código de activación</span>",
+  "placeholder=\"Enter Code\"": "placeholder=\"Escribe el código\"",
+  ">Submit</button>": ">Enviar</button>",
+  "<div>Not logged in anywhere else?</div>": "<div>¿No tienes sesión iniciada en otro dispositivo?</div>",
+  "Log In With Recovery Key": "Entrar con Clave de Recuperación"
+}

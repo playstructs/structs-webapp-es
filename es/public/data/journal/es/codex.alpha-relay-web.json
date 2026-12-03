@@ -1,0 +1,26 @@
+{
+  "id": "codex.alpha-relay-web",
+  "title": "Red de Relés Alfa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Como la demanda de Materia Alfa supera con creces la oferta disponible, cualquier reactor o sistema de impulso que utilice Materia Alfa es un recurso crítico y un posible blanco para piratas, corporaciones rivales o incluso estados."
+    },
+    {
+      "type": "p",
+      "text": "Por ello, los Reactores Alfa de gran escala deben estar fuertemente fortificados y defendidos por flotas militares propias, lo que complica abastecer de energía a colonias repartidas entre varios planetas y sistemas. Para resolverlo se creó la Red de Relés Alfa."
+    },
+    {
+      "type": "p",
+      "text": "Repartidos por todo el espacio del CEA, cada Relé Alfa utiliza una pequeña reserva de Materia Alfa para crear un Campo de Distorsión Espacial muy concentrado. Al conectarse con otros nodos de la red, se forman filamentos de espacio altamente comprimido. A través de ellos, la energía puede transmitirse a velocidades superlumínicas y a distancias que de otro modo serían imposibles."
+    },
+    {
+      "type": "p",
+      "text": "El resultado es una red inalámbrica de transferencia de energía de enorme eficiencia. Gracias a ella, el Mundo Capital de un Gremio o una facción que opere un Reactor Alfa bien defendido puede distribuir energía a cualquier número de mundos dependientes."
+    },
+    {
+      "type": "p",
+      "text": "Aunque los nodos de la red son vulnerables, la cantidad relativamente pequeña de Materia Alfa que contiene cada uno no resulta un botín atractivo para los piratas si se sopesan las consecuencias prácticas y políticas de interferir en el funcionamiento de la red. Al tratarse de una infraestructura compartida por casi todas las facciones del espacio del CEA, quien interrumpa el servicio se arriesga a ser considerado enemigo público de toda la comunidad galáctica."
+    }
+  ]
+}

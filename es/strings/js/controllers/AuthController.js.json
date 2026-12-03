@@ -1,0 +1,10 @@
+{
+  "'Skip Tutorial?'": "'¿Saltar el entrenamiento?'",
+  "'Are you sure you want to skip the tutorial? You can revisit the tutorial later from the menu.'": "'¿Seguro que quieres saltar el entrenamiento? Puedes volver a él más tarde desde el menú.'",
+  "'Skip Tutorial',": "'Saltar',",
+  "menuWaitingOptions.headerBtnLabel = 'Logout';": "menuWaitingOptions.headerBtnLabel = 'Salir';",
+  "menuWaitingOptions.waitingMessage = 'Logging out.';": "menuWaitingOptions.waitingMessage = 'Cerrando sesión.';",
+  "$keep": [
+    "Auth"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "howto.counter-attacks",
+  "title": "Contraataques",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muchas Estructuras pueden responder a los ataques enemigos con un **Contraataque**."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/counter-indicator.png",
+      "width": 48,
+      "text": "Una Estructura con la habilidad Contraataque intentará automáticamente **Contraatacar** cuando un enemigo la tome como Blanco."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/land-30.png",
+      "width": 36,
+      "text": "Los Contraataques solo pueden tener como Blanco ciertos **Campos de Batalla**. Revisa las habilidades de una Estructura para saber contra qué Campos de Batalla puede lanzar Contraataques."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-block.png",
+      "width": 48,
+      "text": "Los Defensores **no pueden Bloquear** el Daño de los Contraataques. El Daño de un Contraataque siempre recae en la Estructura que lo provocó."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-counter.png",
+      "width": 48,
+      "text": "Los **Defensores** lanzarán Contraataques, si pueden, en nombre de las Estructuras que defienden."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/adv.-counterattack.png",
+      "width": 36,
+      "text": "Algunas Estructuras tienen habilidades de Contraataque especializadas, como el **Contraataque Av.** Revisa las habilidades de cada Estructura para entender lo que puede hacer."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/counter-example.png",
+      "width": 128,
+      "text": "[[Ejemplo:]] Un Lanzador SAM enemigo ataca al Bombardero Furtivo del jugador, que tiene la habilidad Contraataque. En respuesta, el Bombardero Furtivo del jugador lanza automáticamente un Contraataque y le inflige 1 de Daño al Lanzador SAM enemigo."
+    }
+  ]
+}

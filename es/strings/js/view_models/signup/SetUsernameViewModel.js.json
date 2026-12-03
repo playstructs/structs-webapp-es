@@ -1,0 +1,10 @@
+{
+  "'SN.Corporation'": "'{{guild}}'",
+  "Only <strong>letters</strong>, <strong>numbers</strong>, <strong>-</strong> and <strong>_</strong> are allowed. <strong>Length</strong> must be between <strong>3</strong> and <strong>20</strong> characters.": "Solo se permiten <strong>letras</strong>, <strong>números</strong>, <strong>-</strong> y <strong>_</strong>. La <strong>longitud</strong> debe ser de <strong>3</strong> a <strong>20</strong> caracteres.",
+  "<div class=\"set-username-profile-created\">Profile Created</div>": "<div class=\"set-username-profile-created\">Perfil creado</div>",
+  "`Welcome, ${this.gameState.signupRequest.username}.`": "`Te damos la bienvenida, ${this.gameState.signupRequest.username}.`",
+  "<span>Display Name</span>": "<span>Nombre de usuario</span>",
+  "placeholder=\"Your Name\"": "placeholder=\"Tu nombre\"",
+  ">Submit</button>": ">Enviar</button>",
+  "`To begin, please confirm your identity.`": "`Para comenzar, confirma tu identidad, por favor.`"
+}

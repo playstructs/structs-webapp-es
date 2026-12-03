@@ -1,0 +1,18 @@
+{
+  "id": "codex.field-generator",
+  "title": "Generador de Campo MG-4 Magenta",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "En el espacio fronterizo es fundamental reducir los posibles puntos de fallo que puedan provocar la pérdida de Materia Alfa. Por eso, normalmente solo la Nave de Mando ST-21 transporta una reserva de Materia Alfa, imprescindible para los viajes interestelares. Su Impulsor Alfa interno genera después energía suficiente para abastecer toda la explotación minera del planeta."
+    },
+    {
+      "type": "p",
+      "text": "Sin embargo, condiciones planetarias imprevistas —o necesidades defensivas— obligan a veces a instalar una fuente de energía secundaria en la superficie. El Generador de Campo de Emergencia MG-4 “Magenta” está diseñado para desplegarse con rapidez en terrenos diversos, o incluso en plataformas marinas, y aportar energía adicional en muy poco tiempo."
+    },
+    {
+      "type": "p",
+      "text": "Una vez agotado y refinado el Mineral del planeta, el MG-4 instalado suele reconvertirse en una central eléctrica más permanente que abastece el asentamiento del mundo, ya listo para la colonización."
+    }
+  ]
+}

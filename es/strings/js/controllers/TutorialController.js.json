@@ -1,0 +1,14 @@
+{
+  "'Loading...', TUTORIAL_COPY": "'Cargando...', TUTORIAL_COPY",
+  "'Restart Tutorial?'": "'¿Reiniciar el tutorial?'",
+  "'Are you sure you want to restart the tutorial? Your progress will be reset.'": "'¿Seguro que quieres reiniciar el tutorial? Se perderá tu progreso.'",
+  "'Restart Tutorial',": "'Reiniciar',",
+  "'Abandon Tutorial?'": "'¿Abandonar el tutorial?'",
+  "'Are you sure you want to abandon the tutorial? You can revisit the tutorial later from the menu.'": "'¿Seguro que quieres abandonar el tutorial? Puedes retomarlo más tarde desde el menú.'",
+  "'Abandon Tutorial',": "'Abandonar',",
+  "'Status',": "'Estado',",
+  "'CMD Ship jumping to a new planet'": "'Nave de Mando saltando a un nuevo planeta'",
+  "$keep": [
+    "Tutorial"
+  ]
+}

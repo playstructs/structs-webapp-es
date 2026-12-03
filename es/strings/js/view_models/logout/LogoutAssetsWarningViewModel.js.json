@@ -1,0 +1,7 @@
+{
+  "view.messageHeaderText = 'IMPORTANT';": "view.messageHeaderText = 'IMPORTANTE';",
+  "data-sui-tooltip=\"The Player Account holds your funds independently of any signing device.\"": "data-sui-tooltip=\"La Cuenta de Jugador guarda tus recursos sin depender de ningún dispositivo.\"",
+  ">Player Account.</a>": ">Cuenta de Jugador.</a>",
+  "data-sui-tooltip=\"Alpha Matter\"": "data-sui-tooltip=\"Materia Alfa\"",
+  "The following assets are held by this device. ${wording.ifLoggedOut}, they will be swept to your": "Este dispositivo guarda los siguientes recursos. ${wording.ifLoggedOut}, se enviarán a tu"
+}

@@ -1,0 +1,10 @@
+{
+  "pageHeader.pageLabel = 'Confirm Recovery Key';": "pageHeader.pageLabel = 'Confirmar Clave de Recuperación';",
+  "<div>To confirm your Recovery Key, enter each word, in order, separated by spaces.</div>": "<div>Para confirmar tu Clave de Recuperación, escribe cada palabra en orden, separadas por espacios.</div>",
+  "<span>Confirm Recovery Key</span>": "<span>Confirmar Clave de Recuperación</span>",
+  "placeholder=\"word word word ...\"": "placeholder=\"palabra palabra palabra ...\"",
+  ">Next</button>": ">Siguiente</button>",
+  "submitBtn.textContent = 'Signing Up...';": "submitBtn.textContent = 'Registrando...';",
+  "submitBtn.textContent = 'Try Again';": "submitBtn.textContent = 'Reintentar';",
+  "We couldn't complete your signup. The guild may be temporarily unavailable. Please try again in a moment.": "No pudimos completar tu registro. Puede que el gremio no esté disponible por el momento. Inténtalo de nuevo en un momento."
+}

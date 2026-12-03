@@ -1,0 +1,5 @@
+{
+  ">Victory!</strong> The enemy\\'s planetary shield has been defeated.'": ">¡Victoria!</strong> El Escudo Planetario enemigo ha caído.'",
+  "`You recovered <strong class=\"sui-text-primary\">${this.alphaOreRecovered} Alpha Ore</strong> from the enemy base.`": "`Recuperaste <strong class=\"sui-text-primary\">${this.alphaOreRecovered} de Mineral Alfa</strong> de la base enemiga.`",
+  "'Your fleet will now return to base.'": "'Tu flota volverá ahora a la base.'"
+}

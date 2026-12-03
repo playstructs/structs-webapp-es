@@ -1,0 +1,18 @@
+{
+  "id": "codex.ac-4-archer-mobile-artillery",
+  "title": "Artillería Móvil AC-4 Archer",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La Estructura de Artillería Móvil AC-4, bautizada “Archer” por sus fabricantes, es una unidad de combate terrestre concebida para tácticas de golpe y retirada."
+    },
+    {
+      "type": "p",
+      "text": "La Archer emplea su artillería integrada para lanzar ataques balísticos de largo alcance contra blancos en tierra y en el mar. Su diseño ligero y sus robustos sistemas de movilidad le permiten replegarse con rapidez tras cada ataque y eludir cualquier represalia inmediata del enemigo."
+    },
+    {
+      "type": "p",
+      "text": "La AC-4 aparece con frecuencia en el material publicitario con el que se promocionan los servicios del Conglomerado en los mundos del CEA. Por ello, algunas inteligencias que operan equipos de clase Archer han dado en decorar con diseños propios la característica placa frontal de la unidad, con la esperanza de alcanzar la fama en las redes sociales. En la intranet del Conglomerado, los comentaristas apodan con desdén “Archies” a estas Estructuras ávidas de atención."
+    }
+  ]
+}

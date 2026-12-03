@@ -1,0 +1,18 @@
+{
+  "id": "codex.hd-44-hydra-ocean-cruiser",
+  "title": "Crucero Oceánico HD-44 Hydra",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Crucero HD-44 “Hydra” es un buque de guerra fuertemente armado, diseñado para operaciones de combate en mundos oceánicos."
+    },
+    {
+      "type": "p",
+      "text": "Considerado el hermano atmosférico del Acorazado CT-C, el Hydra está concebido como un pilar de la defensa planetaria, capaz de responder a multitud de tácticas enemigas en cualquier punto de un mundo."
+    },
+    {
+      "type": "p",
+      "text": "Para ello, el Crucero HD-44 lleva una dotación de Misiles de Bombardeo Planetario PBM-17 capaces de alcanzar despliegues enemigos en tierra y mar. Además, el Hydra está equipado con Cañones Balísticos Antiaéreos Modelo 7 para disuadir los bombardeos enemigos, y con un Sistema de Guerra Electrónica que neutraliza las armas “inteligentes” que se le aproximan."
+    }
+  ]
+}

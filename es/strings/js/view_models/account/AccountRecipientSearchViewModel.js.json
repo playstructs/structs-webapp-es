@@ -1,0 +1,10 @@
+{
+  "        'Find Recipient',\n": "        'Buscar destinatario',\n",
+  "<div>Who do you want to send to?</div>": "<div>¿A quién quieres enviar?</div>",
+  "<span>Player Search</span>": "<span>Buscar jugador</span>",
+  "placeholder=\"Name, PID, or Address\"": "placeholder=\"Nombre, PID o dirección\"",
+  "<span>Filter By Guild</span>": "<span>Filtrar por gremio</span>",
+  "<option value=\"\">Any Guild</option>": "<option value=\"\">Cualquier gremio</option>",
+  "sui-mod-disabled\" disabled>Search</button>": "sui-mod-disabled\" disabled>Buscar</button>",
+  "sui-input-text-warning\">Enter at least 3 characters, using only letters, numbers, '-' and '_'.</div>": "sui-input-text-warning\">Escribe al menos 3 caracteres, solo letras, números, '-' y '_'.</div>"
+}

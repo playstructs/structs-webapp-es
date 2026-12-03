@@ -1,0 +1,32 @@
+{
+  ">Visit the ${this.guild.name} Guild Site <i": ">Visitar el sitio de ${this.guild.name} <i",
+  "          Players joining a Guild are required to play Structs through that Guild's external game client.\n": "          Quien se une a un Gremio debe jugar a Structs desde el cliente de juego externo de ese Gremio.\n",
+  ">Join Discord</a>": ">Unirse al Discord</a>",
+  "alt=\"${this.guild.name} logo\"": "alt=\"Logo de ${this.guild.name}\"",
+  "MenuPage.setPageTemplateHeaderBtn('Guild Profile',": "MenuPage.setPageTemplateHeaderBtn('Perfil del Gremio',",
+  ": 'Name Redacted'}": ": 'Nombre Censurado'}",
+  "                Guild ID #${this.guild.id}\n": "                ID de Gremio #${this.guild.id}\n",
+  "sui-text-header\">Guild Data</div>": "sui-text-header\">Datos del Gremio</div>",
+  ": 'Description Redacted'}": ": 'Descripción Censurada'}",
+  "sui-text-header\">Guild Power</div>": "sui-text-header\">Potencia del Gremio</div>",
+  "                  Guild Minimum\n": "                  Mínimo del Gremio\n",
+  "data-sui-tooltip=\"The minimum Alpha Matter that must be infused for Guild Membership.\"": "data-sui-tooltip=\"La Materia Alfa mínima que hay que infundir para ser miembro del Gremio.\"",
+  "'Minimum alpha required to join guild',": "'Alfa mínimo para unirse al gremio',",
+  "                  Avg. Base Energy Supply\n": "                  Suministro base medio\n",
+  "data-sui-tooltip=\"The average amount of Energy supplied to members.\"": "data-sui-tooltip=\"La cantidad media de Energía que reciben los miembros.\"",
+  "'Average energy supplied to guild members',": "'Energía media suministrada a los miembros del gremio',",
+  "data-sui-tooltip=\"The amount of Energy supplied for each additional Alpha Matter infused.\"": "data-sui-tooltip=\"La Energía suministrada por cada unidad adicional de Materia Alfa infundida.\"",
+  "<div>Commission</div>": "<div>Comisión</div>",
+  "'The guild\\'s cut',": "'La parte del gremio',",
+  "<div>Alpha Infused</div>": "<div>Alfa infundido</div>",
+  "'Alpha infused with the guild',": "'Alfa infundido en el gremio',",
+  "<div>Energy Usage</div>": "<div>Consumo de Energía</div>",
+  "'Cumulative guild member energy usage',": "'Consumo de energía acumulado de los miembros del gremio',",
+  "sui-text-header\">Guild Statistics</div>": "sui-text-header\">Estadísticas del Gremio</div>",
+  "<div>Members</div>": "<div>Miembros</div>",
+  "<div>Planets Completed</div>": "<div>Planetas completados</div>",
+  "                  Reactor Efficiency\n": "                  Eficiencia del Reactor\n",
+  "$keep": [
+    "Discord"
+  ]
+}

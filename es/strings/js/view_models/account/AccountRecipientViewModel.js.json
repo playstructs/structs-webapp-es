@@ -1,0 +1,12 @@
+{
+  "let html = 'Non-Player Address';": "let html = 'Dirección sin Jugador';",
+  ": 'Name Redacted';": ": 'Nombre Censurado';",
+  "? `Player Details` : 'Recipient Details';": "? `Datos del jugador` : 'Datos del destinatario';",
+  "<div>Guild</div>": "<div>Gremio</div>",
+  "            Player ID\n": "            ID de Jugador\n",
+  "data-sui-tooltip=\"The unique in-game identifier for the player.\"": "data-sui-tooltip=\"El identificador único del jugador en el juego.\"",
+  "            Blockchain Address\n": "            Dirección de la cuenta\n",
+  "data-sui-tooltip=\"The public wallet address for the player.\"": "data-sui-tooltip=\"La dirección pública de la cuenta del jugador.\"",
+  "MenuPage.setPageTemplateHeaderBtn('Recipient',": "MenuPage.setPageTemplateHeaderBtn('Destinatario',",
+  ">Select This Player</a>": ">Seleccionar a este jugador</a>"
+}

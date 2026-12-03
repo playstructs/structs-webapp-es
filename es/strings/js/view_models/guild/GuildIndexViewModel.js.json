@@ -1,0 +1,10 @@
+{
+  "MenuPage.setPageTemplateHeaderBtn('Guild Status');": "MenuPage.setPageTemplateHeaderBtn('Estado del Gremio');",
+  "<span class=\"sui-text-header\">Alpha Reactor</span>": "<span class=\"sui-text-header\">Reactor Alfa</span>",
+  "\">${alphaInfused} Alpha Infused</div>": "\">Alfa infundido: ${alphaInfused}</div>",
+  "<span class=\"sui-text-header\">Guild Profile</span>": "<span class=\"sui-text-header\">Perfil del Gremio</span>",
+  "<span class=\"sui-text-header\">Member Roster</span>": "<span class=\"sui-text-header\">Lista de Miembros</span>",
+  "\">${memberCount} Members</div>": "\">Miembros: ${memberCount}</div>",
+  "<span class=\"sui-text-header\">Guilds Directory</span>": "<span class=\"sui-text-header\">Directorio de Gremios</span>",
+  "\">${guildCount} Guilds</div>": "\">Gremios: ${guildCount}</div>"
+}

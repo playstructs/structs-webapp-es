@@ -1,0 +1,30 @@
+{
+  "id": "howto.planetary-structs",
+  "title": "Estructuras Planetarias",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/extractor-icon.png",
+      "width": 32,
+      "text": "Las **Estructuras Planetarias** son instalaciones permanentes, como Extractores y Refinerías, que forman tu Base Alfa en un planeta."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cannons-icon.png",
+      "width": 32,
+      "text": "Las Estructuras Planetarias cumplen distintas **funciones**, como obtener recursos, reforzar las defensas o generar Energía."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/beacon-icon.png",
+      "width": 32,
+      "text": "Las Estructuras Planetarias solo pueden desplegarse en casillas con **Balizas Planetarias**."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "Cuando tu Nave de Mando **parte** para establecer una nueva Base Alfa, tus Estructuras Planetarias se quedan atrás."
+    }
+  ]
+}

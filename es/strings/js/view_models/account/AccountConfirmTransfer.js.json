@@ -1,0 +1,13 @@
+{
+  "options.headerBtnLabel = 'Transferring...';": "options.headerBtnLabel = 'Transfiriendo...';",
+  "'The transfer continues if you leave this screen.'": "'La transferencia continúa aunque salgas de esta pantalla.'",
+  "'Confirmed on chain. Your transfer history has not caught up yet; check it again shortly.'": "'Transferencia confirmada. Tu historial aún no se ha actualizado; vuelve a revisarlo en un momento.'",
+  "let html = 'Non-Player Address';": "let html = 'Dirección sin Jugador';",
+  ": 'Name Redacted';": ": 'Nombre Censurado';",
+  "MenuPage.setPageTemplateHeaderBtn('Confirm Transfer',": "MenuPage.setPageTemplateHeaderBtn('Confirmar transferencia',",
+  "sui-text-header\">Transaction Details</div>": "sui-text-header\">Detalles de la transferencia</div>",
+  "<div>Amount</div>": "<div>Cantidad</div>",
+  "<div>Recipient</div>": "<div>Destinatario</div>",
+  ">Cancel</a>": ">Cancelar</a>",
+  ">Transfer Now</a>": ">Transferir ahora</a>"
+}

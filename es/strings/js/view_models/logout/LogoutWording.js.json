@@ -1,0 +1,6 @@
+{
+  "headerBtnLabel: fromAccount ? 'Log Out' : 'Manage Device',": "headerBtnLabel: fromAccount ? 'Cerrar sesión' : 'Gestionar dispositivo',",
+  "stayLabel: isThisDevice ? 'Stay Logged In' : 'Keep Device',": "stayLabel: isThisDevice ? 'Mantener sesión' : 'Conservar dispositivo',",
+  "logoutLabel: isThisDevice ? 'Log Out Now' : 'Log Out Device',": "logoutLabel: isThisDevice ? 'Salir ahora' : 'Desconectar',",
+  "ifLoggedOut: isThisDevice ? 'If you log out' : 'If it is logged out',": "ifLoggedOut: isThisDevice ? 'Si cierras sesión' : 'Si se desconecta',"
+}

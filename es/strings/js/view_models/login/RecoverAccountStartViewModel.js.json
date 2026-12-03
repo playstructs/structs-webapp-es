@@ -1,0 +1,9 @@
+{
+  "'Recover Account'": "'Recuperar cuenta'",
+  "waitingOptions.waitingMessage = 'Recovering your account.';": "waitingOptions.waitingMessage = 'Recuperando tu cuenta.';",
+  "<div>Please enter the 12-word Recovery Key associated with your account.</div>": "<div>Escribe la Clave de Recuperación de 12 palabras de tu cuenta.</div>",
+  ">What is my Recovery Key?</a>": ">¿Qué es mi Clave de Recuperación?</a>",
+  "<span>Recovery Key</span>": "<span>Clave de Recuperación</span>",
+  "placeholder=\"word word word ...\"": "placeholder=\"palabra palabra palabra ...\"",
+  ">Next</button>": ">Siguiente</button>"
+}

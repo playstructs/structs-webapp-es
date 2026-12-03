@@ -1,0 +1,48 @@
+{
+  "id": "howto.battlegrounds",
+  "title": "Campos de Batalla",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cada Mapa Planetario se compone de dos o más **Campos de Batalla**:"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/land.png",
+      "width": 24,
+      "text": "**Tierra**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/water.png",
+      "width": 24,
+      "text": "**Agua**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/air.png",
+      "width": 24,
+      "text": "**Aire**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/space.png",
+      "width": 24,
+      "text": "**Espacio**"
+    },
+    {
+      "type": "p",
+      "text": "Cada Estructura solo puede desplegarse en ciertos Campos de Batalla. Por ejemplo, un Tanque solo puede desplegarse en Tierra."
+    },
+    {
+      "type": "p",
+      "text": "Las habilidades ofensivas de cada Estructura solo pueden tener como Blanco ciertos Campos de Batalla. Por ejemplo, el Misil RPTR del Lanzador SAM solo puede tener como Blanco Aire y Espacio. Revisa tus Estructuras y sus habilidades para entender cómo los Campos de Batalla afectan a lo que pueden hacer."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/battlegroundexample.png",
+      "width": 128,
+      "text": "[[Ejemplo:]] El Bombardero Furtivo es una unidad de **Aire** que puede tener como Blanco Estructuras en **Tierra** y **Agua**. Es vulnerable a las Estructuras que pueden atacar unidades de **Aire**."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "codex.lk-7-lookout-planetary-defense-cannon",
+  "title": "Cañón de Defensa Planetaria LK-7 Lookout",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Cañón de Defensa Planetaria LK-7 “Lookout” es una instalación defensiva que se comercializa como la “disuasión definitiva” contra asaltantes y piratas en el espacio fronterizo."
+    },
+    {
+      "type": "p",
+      "text": "La función principal del Lookout es dar fuego de apoyo a una fuerza de Estructuras que defiende una Base Alfa. Irónicamente, esta “disuasión antipiratas” es igual de popular entre los asaltantes, que la usan para defender sus propias bases, lo que ha llevado a algunos comentaristas de la red a acusar a la empresa de no investigar a sus clientes a propósito."
+    },
+    {
+      "type": "p",
+      "text": "Una inteligencia de Estructura que opera un CDP Lookout tiene acceso a una red de sensores planetaria diseñada para identificar con rapidez a las unidades enemigas que llevan a cabo operaciones ofensivas."
+    },
+    {
+      "type": "p",
+      "text": "La excepcional puntería del LK-7 permite entonces lanzar contraataques contra las fuerzas enemigas en todo tipo de campos de batalla planetarios."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "codex.command-ship",
+  "title": "Nave de Mando ST-21 Spearpoint",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La Nave de Mando ST-21 “Spearpoint” es el rostro moderno de las colonias mineras de Materia Alfa operadas por Estructuras en toda la galaxia. Diseñada por ingenieros del Conglomerado como fábrica móvil y centro de mando, despliega y transmite órdenes a todas las Estructuras Planetarias y de Flota bajo su mando."
+    },
+    {
+      "type": "p",
+      "text": "La ST-21 está diseñada específicamente para establecer y defender Bases Alfa en mundos inexplorados. Capaz de operar tanto dentro de la atmósfera como en el vacío del espacio, está preparada para resistir una infinidad de condiciones y entornos. Su avanzado sistema de impulso, alimentado por Materia Alfa, le permite alcanzar velocidades muy superiores a la de la luz. Por su parte, sus avanzadas capacidades de fabricación permiten a la Spearpoint ensamblar y desplegar una gran variedad de Estructuras en cualquier campo de batalla."
+    },
+    {
+      "type": "p",
+      "text": "Gracias a la tecnología informática de las Estructuras, la ST-21 alberga los sistemas de guerra electrónica más sofisticados del espacio del CEA. En caso de incursión, la Spearpoint defiende activamente los sistemas críticos de la Base Alfa contra la intrusión electrónica. Esto convierte a la Nave de Mando en un blanco prioritario para los piratas, ya que es poco probable que una incursión tenga éxito con una ST-21 en posición."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "p",
+      "text": "[[Misil Chimera]]\nArma Inteligente"
+    },
+    {
+      "type": "p",
+      "text": "El Misil CH-51, apodado “Chimera”, es un armamento inteligente polivalente diseñado para enfrentarse al enemigo en multitud de entornos. El Chimera puede lanzarse contra blancos en tierra, mar, aire y espacio. Sin embargo, su propulsión es limitada y no resulta adecuado contra enemigos a mayor distancia, como los blancos tierra-aire."
+    },
+    {
+      "type": "p",
+      "text": "El CH-51 es el arma principal de la Nave de Mando ST-21 “Spearpoint”. Su versatilidad es esencial para que la ST-21 pueda defenderse en los entornos impredecibles de los mundos inexplorados."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "p",
+      "text": "[[Deriva Alfa]]\nHabilidad"
+    },
+    {
+      "type": "p",
+      "text": "Como las explotaciones mineras de Alfa son cada vez más a menudo blanco de los asaltantes, algunos comandantes de flota han empezado a recurrir a tácticas ingeniosas —y a veces peligrosas— para obtener ventaja en combate."
+    },
+    {
+      "type": "p",
+      "text": "Un ejemplo es el uso del Impulsor Alfa de la Nave de Mando ST-21 —empleado tradicionalmente para recorrer grandes distancias interestelares— para cambiar rápidamente de campo de batalla cuando atacan los asaltantes. En la práctica, esto permite a la ST-21 entrar en combate y retirarse en cualquier punto del planeta de forma casi instantánea."
+    },
+    {
+      "type": "p",
+      "text": "La mayoría de los fabricantes advierten del peligro de activar Impulsores de Distorsión Espacial a menos de 500,000 kilómetros de un cuerpo planetario, y prohíben expresamente estas maniobras en sus Condiciones del Servicio. Aun así, muchos comandantes de flota consideran que la ventaja táctica de la llamada “Deriva Alfa” bien vale la pérdida de la garantía."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "emptyHTML(message = 'No Activity')": "emptyHTML(message = 'Sin actividad')",
+  "          Other\n        </span>": "          Otros\n        </span>",
+  ": 'No Winner';": ": 'Sin Ganador';",
+  "<div class=\"sui-text-header\">Winning Guild</div>": "<div class=\"sui-text-header\">Gremio Ganador</div>",
+  "data-sui-tooltip=\"Influence Points\"": "data-sui-tooltip=\"Puntos de Influencia\"",
+  "resourceHTML('Sectors Controlled'": "resourceHTML('Sectores controlados'",
+  "resourceHTML('Influence Points'": "resourceHTML('Puntos de Influencia'",
+  "resourceHTML('Position'": "resourceHTML('Posición'",
+  "sui-mod-default\">Defender</span>": "sui-mod-default\">Defensor</span>",
+  "sui-mod-destructive\">Attacker</span>": "sui-mod-destructive\">Asaltante</span>",
+  "{'1': 'Tied First', '2': 'Second Place', '3': 'Third Place', '4': 'Fourth Place'}": "{'1': 'Empate en 1.º', '2': 'Segundo Lugar', '3': 'Tercer Lugar', '4': 'Cuarto Lugar'}",
+  "<div class=\"sui-text-header sui-text-hint\">Top Guild</div>": "<div class=\"sui-text-header sui-text-hint\">Mejor Gremio</div>",
+  "<div class=\"sui-text-header sui-text-hint\">Top Player</div>": "<div class=\"sui-text-header sui-text-hint\">Mejor Jugador</div>",
+  "sui-text-primary\">Sector Results</div>": "sui-text-primary\">Resultados del Sector</div>",
+  "emptyHTML('No Activity in Sector')": "emptyHTML('Sin actividad en el Sector')",
+  "$keep": [
+    "PID #",
+    "VS"
+  ]
+}

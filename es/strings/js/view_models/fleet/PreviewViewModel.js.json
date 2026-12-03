@@ -1,0 +1,8 @@
+{
+  "'Undiscovered Ore',": "'Mineral sin descubrir',",
+  "'Ore Mined',": "'Mineral Extraído',",
+  ">Launch Fleet</a>": ">Lanzar Flota</a>",
+  "$keep": [
+    "PID #"
+  ]
+}

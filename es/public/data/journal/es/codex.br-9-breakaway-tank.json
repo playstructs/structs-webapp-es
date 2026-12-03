@@ -1,0 +1,14 @@
+{
+  "id": "codex.br-9-breakaway-tank",
+  "title": "Tanque BR-9 Breakaway",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Tanque BR-9 es la columna vertebral de las operaciones de combate y defensa terrestres en la frontera Alfa. Protegido por capas de blindaje ablativo, el BR-9 resiste mucho más castigo que otras Estructuras de combate antes de quedar fuera de servicio. Esto lo hace idóneo tanto para operaciones de combate en primera línea como para posiciones más defensivas."
+    },
+    {
+      "type": "p",
+      "text": "Bautizado “Breakaway” por entusiastas publicistas en honor a su característico blindaje ablativo, los comandantes de flota prefieren llamar al BR-9 “la cebolla”, porque, según dicen, al enemigo no le queda más remedio que llorar mientras intenta quitarle las capas."
+    }
+  ]
+}

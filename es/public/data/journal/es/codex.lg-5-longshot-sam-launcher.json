@@ -1,0 +1,18 @@
+{
+  "id": "codex.lg-5-longshot-sam-launcher",
+  "title": "Lanzador SAM LG-5 Longshot",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El Lanzamisiles Multiblanco LG-5, apodado “Longshot”, es una plataforma de misiles móvil diseñada en respuesta a los bombardeos piratas, que se intensificaron tras la llegada al mercado del popular Tanque BR-9 “Breakaway”."
+    },
+    {
+      "type": "p",
+      "text": "El Longshot se desarrolló con cuatro enormes patas que le permiten desplazarse por el terreno imprevisible de mundos inexplorados, desde donde puede lanzar sus Misiles Guiados RPTR contra blancos tanto aéreos como espaciales."
+    },
+    {
+      "type": "p",
+      "text": "Los expertos de sofá de los foros de la red han criticado el diseño del Lanzador Longshot y se preguntan para qué necesita una plataforma de misiles de largo alcance un costoso sistema de movilidad."
+    }
+  ]
+}

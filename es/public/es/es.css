@@ -1,0 +1,20 @@
+/*
+ * Spanish letters for structs-webapp's fonts.
+ *
+ * DirectiveZero and ExtremeHazard are ASCII only. Rather than restyle every
+ * rule that uses them, each family gains a second face covering only the
+ * characters es/art/fonts.py draws for it. The browser takes those from here
+ * and everything else from webapp's own fonts.
+ */
+
+@font-face {
+  font-family: DirectiveZero;
+  src: url(/es/fonts/DirectiveZero-es.woff2) format('woff2');
+  unicode-range: U+A1, U+AA, U+B0, U+BA, U+BF, U+C1, U+C9, U+CD, U+D1, U+D3, U+DA, U+DC, U+E1, U+E9, U+ED, U+F1, U+F3, U+FA, U+FC, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: ExtremeHazard;
+  src: url(/es/fonts/ExtremeHazard-es.woff2) format('woff2');
+  unicode-range: U+A1, U+AA, U+B0, U+BA, U+BF, U+C1, U+C9, U+CD, U+D1, U+D3, U+DA, U+DC, U+E1, U+E9, U+ED, U+F1, U+F3, U+FA, U+FC, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}

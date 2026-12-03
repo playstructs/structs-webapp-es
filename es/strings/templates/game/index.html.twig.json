@@ -1,0 +1,11 @@
+{
+  "alt=\"Structs logo with animated progress bar\"": "alt=\"Logo de Structs con barra de progreso animada\"",
+  "<h1>Loading Assets</h1>": "<h1>Cargando recursos</h1>",
+  "$keep": [
+    "{% extends 'base.html.twig' %}",
+    "{% block title %}Structs{% endblock %}",
+    "{% block body %}",
+    "{% endblock %}",
+    "Structs"
+  ]
+}

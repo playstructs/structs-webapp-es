@@ -1,0 +1,9 @@
+{
+  "alt=\"Guild ${guildSearchResultDTO.name}'s logo\"": "alt=\"Logo del gremio ${guildSearchResultDTO.name}\"",
+  ": `Guild #${guildSearchResultDTO.guild_id}`;": ": `Gremio #${guildSearchResultDTO.guild_id}`;",
+  "'Number of members in the guild',": "'Número de miembros del gremio',",
+  "'Alpha infused with the guild',": "'Alfa infundido en el gremio',",
+  ">View</a>": ">Ver</a>",
+  "`<div>Guild has no members yet.</div>`": "`<div>Aún no hay gremios.</div>`",
+  "MenuPage.setPageTemplateHeaderBtn('Guilds Directory',": "MenuPage.setPageTemplateHeaderBtn('Directorio de Gremios',"
+}
