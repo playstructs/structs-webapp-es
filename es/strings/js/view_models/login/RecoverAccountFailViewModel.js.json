@@ -1,7 +1,9 @@
 {
   "'Recover Account'": "'Recuperar cuenta'",
   "Invalid Recovery Key": "Clave de Recuperación no válida",
-  "<div>The Recovery Key provided did not match any known account. Please ensure each word is spelled correctly and is entered in the correct order.</div>": "<div>La Clave de Recuperación no coincide con ninguna cuenta conocida. Comprueba que cada palabra esté bien escrita y en el orden correcto.</div>",
+  "'The Recovery Key provided did not match any known account. Please ensure each word is spelled correctly and is entered in the correct order.'": "'La Clave de Recuperación no coincide con ninguna cuenta conocida. Comprueba que cada palabra esté bien escrita y en el orden correcto.'",
   ">Try Again</button>": ">Reintentar</button>",
-  "Log In From Another Device": "Entrar desde otro dispositivo"
+  "Log In From Another Device": "Entrar desde otro dispositivo",
+  "'Recovery Unavailable'": "'Recuperación no disponible'",
+  "'Your account could not be recovered right now. This is not a problem with your Recovery Key. Please try again in a moment.'": "'No se pudo recuperar tu cuenta en este momento. El problema no es tu Clave de Recuperación. Inténtalo de nuevo en un momento.'"
 }
