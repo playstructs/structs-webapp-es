@@ -2,7 +2,7 @@
   "name": "estructs-net",
   "version": "0.1.0",
   "private": true,
-  "description": "estructs.net: the structs-webapp game client, built from the structs-webapp submodule (its objectives branch) with its text in Spanish.",
+  "description": "estructs.net: the structs-webapp game client, built from the structs-webapp submodule with its text in Spanish.",
   "license": "Apache-2.0",
   "scripts": {
     "postinstall": "npm --prefix structs-webapp/src ci --no-audit --no-fund",

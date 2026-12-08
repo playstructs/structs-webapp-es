@@ -2,7 +2,7 @@
 
 The [structs-webapp](https://github.com/playstructs/structs-webapp) game client,
 in Spanish. structs-webapp is a git submodule (`structs-webapp/`, following its
-`objectives` branch: the Performance Review, the Journal and the ticker) and
+`main` branch) and
 its client is built as it is: its own JavaScript, page, styles and art, with
 its webpack configuration as the starting point. What this repository adds is
 the Spanish overlay in [`es/`](es/README.md), applied while webpack reads
@@ -75,7 +75,7 @@ this browser signs with.
 
 ## The Performance Review and the Journal
 
-The objectives branch looks its newer text up by key (`js/i18n/Copy.js`) and
+structs-webapp looks its newer text up by key (`js/i18n/Copy.js`) and
 reads the Journal from `/data/journal/<language>/`. The page is always Spanish:
 `es/copy/` holds the keyed copy and `es/public/data/journal/es/` the Journal
 (How to Play and the Codex), with English wherever either lacks something.
@@ -98,7 +98,7 @@ from `main`.
 npm run update:webapp
 ```
 
-This moves the submodule to the latest `objectives`, installs its dependencies
+This moves the submodule to the latest `main`, installs its dependencies
 and runs the audit, which lists what the update touched: `stale` (English
 changed upstream, in source, keyed copy or a Journal file), `untranslated`,
 `orphan`, `broken` and `mismatch`. `npm test` fails while any remain. After
