@@ -1,0 +1,8 @@
+{
+  "The key below belongs to this device, not to your account, and can only recover your account with this device's permissions.": "La clave de abajo pertenece a este dispositivo, no a tu cuenta, y solo puede recuperar tu cuenta con los permisos de este dispositivo.",
+  "Your account's Recovery Key is still the 12 words created when you signed up.": "La Clave de Recuperación de tu cuenta sigue siendo las 12 palabras creadas cuando te registraste.",
+  "If you logged in here with your Recovery Key, that is the one to keep safe.": "Si iniciaste sesión aquí con tu Clave de Recuperación, esa es la que debes guardar bien.",
+  "'Recovery Key'": "'Clave de Recuperación'",
+  "<div>Write down your 12-word Recovery Key and keep it in a safe place. You will need this Key to recover your account if you log out or clear your browser cache.</div>": "<div>Anota tu Clave de Recuperación de 12 palabras y guárdala en un lugar seguro. La necesitarás para recuperar tu cuenta si cierras sesión o borras la caché del navegador.</div>",
+  ">Learn More About Recovery Keys</a>": ">Más sobre las Claves de Recuperación</a>"
+}

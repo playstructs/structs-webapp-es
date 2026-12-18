@@ -71,7 +71,9 @@ Sign-up has no recovery key section: once the player has chosen their name, the
 page makes their key and creates the account straight away
 (`es/runtime/account.js`). The Account page has **Descargar jugador**
 (Download Player) where webapp has Log Out: a text file holding the mnemonic
-this browser signs with.
+this browser signs with. webapp's own Recovery Key page in the same menu
+(**Clave de Recuperación**), which shows that key on screen, is kept as it is;
+with sign-up's key section skipped, it is where a player first sees their key.
 
 ## The Performance Review and the Journal
 

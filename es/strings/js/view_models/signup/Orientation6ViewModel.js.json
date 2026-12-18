@@ -1,9 +1,7 @@
 {
-  "`Galactic Codex Entry #2722`": "`Códice Galáctico, entrada #2722`",
-  "`Status: <span class=\"sui-text-destructive\">DISPUTED</span>`": "`Estado: <span class=\"sui-text-destructive\">EN DISPUTA</span>`",
-  "`For this reason, Alpha mining operations are now conducted by a race of advanced machines known as": "`Por eso, hoy las operaciones de extracción de Alfa las lleva a cabo una raza de máquinas avanzadas conocidas como",
-  "data-sui-tooltip=\"A civilization of machines, discovered approximately 1200 years ago.\"": "data-sui-tooltip=\"Una civilización de máquinas descubierta hace unos 1200 años.\"",
-  ">Structs.</a>`": ">Estructuras.</a>`",
-  "`Structs are not officially recognized as sentient lifeforms by the Alpha Star Council, granting them sole access to Alpha-laced worlds.`": "`El Consejo de la Estrella Alfa no reconoce oficialmente a las Estructuras como formas de vida sintientes, lo que les da acceso exclusivo a los mundos ricos en Alfa.`",
-  "`Guilds, species and galactic powers across the Milky Way have established contracts with the Structs Conglomerate to secure Alpha Matter.`": "`Gremios, especies y potencias galácticas de toda la Vía Láctea han firmado contratos con el Conglomerado Structs para asegurarse su Materia Alfa.`"
+  "view.headerText = 'COMBAT STRUCTS';": "view.headerText = 'ESTRUCTURAS DE COMBATE';",
+  "`Hardware License: Inactive`": "`Licencia de hardware: inactiva`",
+  "`Hardware License: <span class=\"sui-text-destructive\">ACTIVATED</span>`": "`Licencia de hardware: <span class=\"sui-text-destructive\">ACTIVADA</span>`",
+  "`The CMD Ship is capable of deploying a variety of specialized Struct hardware configurations for use in your operations.`": "`La Nave de Mando puede desplegar diversas configuraciones de hardware especializadas de Estructuras para tus operaciones.`",
+  "`Military-grade combat Structs are at your disposal. You are authorized to take whatever steps necessary to defend company interests.`": "`Tienes a tu disposición Estructuras de combate de grado militar. Tienes autorización para tomar las medidas que hagan falta para defender los intereses de la empresa.`"
 }

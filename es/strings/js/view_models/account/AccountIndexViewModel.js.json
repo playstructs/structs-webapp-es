@@ -8,7 +8,11 @@
   "<span class=\"sui-text-header\">Devices</span>": "<span class=\"sui-text-header\">Dispositivos</span>",
   "\">${addressCount} Devices Active</div>": "\">Dispositivos activos: ${addressCount}</div>",
   "<span class=\"sui-text-header\">Combat Tutorial</span>": "<span class=\"sui-text-header\">Entrenamiento de Combate</span>",
+  "<span class=\"sui-text-header\">Recovery Key</span>": "<span class=\"sui-text-header\">Clave de Recuperación</span>",
+  ">Privacy Policy</a>": ">Privacidad</a>",
+  ">Terms of Service</a>": ">Términos</a>",
   "$keep": [
-    "PID #"
+    "PID #",
+    "Account"
   ]
 }
