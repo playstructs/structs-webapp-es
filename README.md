@@ -94,6 +94,14 @@ npm run build        # dist/
 sends that header for every file. `.github/workflows/pages.yml` publishes it
 from `main`.
 
+`dist/404.html` is the Sector Blitz leaderboard for one contest
+(`/sector-blitz/contest/{contest}` and `/sector-blitz/contest/{contest}/{sector}`,
+as webapp's routes serve it): a page per contest can't be built ahead of time,
+so it is the page GitHub Pages answers with where there is no file, and it
+reads the contest from its address. At any other unknown address it goes to
+the game. Another host must serve `404.html` the same way for those links to
+work.
+
 ## Updating structs-webapp
 
 ```bash
