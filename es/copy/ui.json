@@ -1,9 +1,9 @@
 {
   "objectives.panel.title": "Objetivos",
+  "objectives.panel.empty": "No hay objetivos por ahora.",
   "objectives.panel.dismiss": "Descartar",
   "objectives.category.performance-review": "Evaluación de Desempeño",
   "objectives.cheatsheet.title": "Objetivo de Desempeño",
-
   "ticker.alpha-ore": "+{n} Mineral Alfa",
   "ticker.alpha-matter": "+{n} Materia Alfa",
   "ticker.deployed": "Desplegada",
@@ -11,7 +11,6 @@
   "ticker.unlocked-howto": "Cómo Jugar: {title}",
   "ticker.unlocked-codex": "Códice: {title}",
   "ticker.unlocked-feature": "Desbloqueado: {name}",
-
   "journal.title": "Diario",
   "journal.codex": "Códice",
   "journal.howto": "Cómo Jugar",

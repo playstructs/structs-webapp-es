@@ -1,11 +1,17 @@
 {
   "alt=\"Structs logo with animated progress bar\"": "alt=\"Logo de Structs con barra de progreso animada\"",
   "<h1>Loading Assets</h1>": "<h1>Cargando recursos</h1>",
+  "{% block title %}Play Structs: Free Open Beta of the 5X Space Strategy Game{% endblock %}": "{% block title %}Juega Structs: beta abierta y gratuita del juego de estrategia espacial 5X{% endblock %}",
+  "title: 'Play Structs: Free Open Beta',": "title: 'Juega Structs: beta abierta y gratuita',",
+  "description: 'Mine Alpha Matter, raid your rivals, and form guilds with friends. No publisher can shut it down. Free open beta.',": "description: 'Extrae Materia Alfa, lanza incursiones contra tus rivales y forma gremios con tus amigos. Ninguna editora puede cerrarlo. Beta abierta y gratuita.',",
   "$keep": [
     "{% extends 'base.html.twig' %}",
     "{% block title %}Structs{% endblock %}",
     "{% block body %}",
     "{% endblock %}",
-    "Structs"
+    "Structs",
+    "{% block meta %}",
+    "{{ include('_page_meta.html.twig', {",
+    "}, with_context = false) }}"
   ]
 }

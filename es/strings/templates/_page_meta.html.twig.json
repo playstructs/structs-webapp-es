@@ -1,0 +1,6 @@
+{
+  "content=\"The Structs logo over a pixel-art planet surface in space\"": "content=\"El logo de Structs sobre la superficie de un planeta en pixel art, en el espacio\"",
+  "$keep": [
+    "{% set origin = 'https://' ~ app.request.httpHost %}"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title: 'Extractor',": "title: 'Extractor',",
+  "action: 'Extract Ore',": "action: 'Extraer Mineral',",
+  "idle: 'The Extractor was idle for too long. Progress was reset.',": "idle: 'El Extractor estuvo inactivo demasiado tiempo. El progreso se reinició.',",
+  "noOre: 'No Ore left on this planet',": "noOre: 'No queda Mineral en este planeta',",
+  "{name: 'Locate Ore', start: 'Start Scan', working: 'Scanning...', done: 'Ore Located'},": "{name: 'Localizar Mineral', start: 'Iniciar escaneo', working: 'Escaneando...', done: 'Mineral localizado'},",
+  "{name: 'Mining Laser', start: 'Activate Laser', working: 'Cutting...', done: 'Path Cleared'},": "{name: 'Láser Minero', start: 'Activar láser', working: 'Cortando...', done: 'Camino despejado'},",
+  "{name: 'Extract Ore', start: 'Extract', working: 'Extracting...', done: 'Ore Extracted'},": "{name: 'Extraer Mineral', start: 'Extraer', working: 'Extrayendo...', done: 'Mineral extraído'},",
+  "title: 'Refinery',": "title: 'Refinería',",
+  "action: 'Refine Ore',": "action: 'Refinar Mineral',",
+  "idle: 'The Refinery was idle for too long. Progress was reset.',": "idle: 'La Refinería estuvo inactiva demasiado tiempo. El progreso se reinició.',",
+  "noOre: 'No Ore to refine',": "noOre: 'No hay Mineral para refinar',",
+  "{name: 'Prep Clean Room', start: 'Prepare', working: 'Prepping...', done: 'Clean Room Ready'},": "{name: 'Preparar Sala Limpia', start: 'Preparar', working: 'Preparando...', done: 'Sala Limpia lista'},",
+  "{name: 'Engage Containment Grid', start: 'Engage', working: 'Engaging...', done: 'Grid Engaged'},": "{name: 'Activar Red de Contención', start: 'Activar', working: 'Activando...', done: 'Red activada'},",
+  "{name: 'Load Ore', start: 'Load', working: 'Loading...', done: 'Ore Loaded'},": "{name: 'Cargar Mineral', start: 'Cargar', working: 'Cargando...', done: 'Mineral cargado'},",
+  "{name: 'Mix Chemical Bath', start: 'Mix', working: 'Mixing...', done: 'Bath Mixed'},": "{name: 'Mezclar Baño Químico', start: 'Mezclar', working: 'Mezclando...', done: 'Baño mezclado'},",
+  "{name: 'Purify Ore', start: 'Purify', working: 'Purifying...', done: 'Ore Purified'},": "{name: 'Purificar Mineral', start: 'Purificar', working: 'Purificando...', done: 'Mineral purificado'},",
+  "{name: 'Stabilize Ore', start: 'Stabilize', working: 'Stabilizing...', done: 'Ore Stabilized'},": "{name: 'Estabilizar Mineral', start: 'Estabilizar', working: 'Estabilizando...', done: 'Mineral estabilizado'},",
+  "$keep": [
+    "Extractor"
+  ]
+}

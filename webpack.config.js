@@ -7,7 +7,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const webpack = require('webpack');
 const {UPSTREAM_SRC} = require('./es/translate.cjs');
-const {renderPage, hasLeaderboard, leaderboardSectors, renderLeaderboardPage, renderContestPage} = require('./es/page.cjs');
+const {renderPage, hasLeaderboard, leaderboardSectors, renderLeaderboardPage, renderContestPage, renderCrawlerFiles} = require('./es/page.cjs');
 
 const upstreamConfigFile = path.join(UPSTREAM_SRC, 'webpack.config.js');
 if (!fs.existsSync(upstreamConfigFile)) {
@@ -97,6 +97,13 @@ class EsSitePlugin {
         }
 
         emitPage('index.html', renderPage(bundle('index')));
+        // robots.txt and sitemap.xml, as webapp's routes answer them.
+        const crawler = renderCrawlerFiles();
+        crawler.dependencies.forEach(dependency => compilation.fileDependencies.add(dependency));
+        crawler.stale.forEach(message => compilation.warnings.push(new WebpackError(`es: ${message}`)));
+        for (const [file, text] of Object.entries(crawler.files)) {
+          compilation.emitAsset(file, new sources.RawSource(text), {minimized: true});
+        }
         // The public leaderboard at /sector-blitz and /sector-blitz/{sector}.
         if (compilation.entrypoints.has('sectorBlitz')) {
           const leaderboard = bundle('sectorBlitz');

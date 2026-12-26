@@ -9,11 +9,8 @@
   "`${dataset.undiscoveredOre} Ore remains to be mined.`": "`Mineral por extraer: ${dataset.undiscoveredOre}`",
   "`<div>${dataset.estTime} Est. time remaining.</div>`": "`<div>Tiempo restante estimado: ${dataset.estTime}</div>`",
   "'Extractor Active'": "'Extractor activo'",
-  "<div>${oreExtracting} Ore extracting.</div>": "<div>Mineral en extracción: ${oreExtracting}</div>",
   "'Ore Ready'": "'Mineral listo'",
-  "`${dataset.oreReady} Ore remains to be refined.`": "`Mineral por refinar: ${dataset.oreReady}`",
   "'Refinery Active'": "'Refinería activa'",
-  "<div>${oreRefining} Ore refining.</div>": "<div>Mineral en refinado: ${oreRefining}</div>",
   "'Power Generation'": "'Potencia Generada'",
   "CMD Ship on station.<br>": "Nave de Mando en posición.<br>",
   "Planetary Defenses are secured.": "Defensas Planetarias seguras.",
@@ -63,6 +60,15 @@
   "? `${watts(headroom)} available.`": "? `Margen: ${watts(headroom)}.`",
   ": `${watts(-headroom)} over.`;": ": `Exceso: ${watts(-headroom)}.`;",
   "return `<br>Using ${watts(load)} of ${watts(capacity)} Energy. ${balance}`;": "return `<br>Consumo: ${watts(load)} de ${watts(capacity)} de Energía. ${balance}`;",
+  "<div>Extraction step in progress.</div>": "<div>Paso de extracción en curso.</div>",
+  "`${dataset.oreReady} Ore is ready to be Refined.`": "`Mineral listo para refinar: ${dataset.oreReady}`",
+  "<div>Refinement step in progress.</div>": "<div>Paso de refinado en curso.</div>",
+  "'Extraction Menu'": "'Menú de Extracción'",
+  "`Extract Alpha Ore from the planet.`": "`Extrae Mineral Alfa del planeta.`",
+  "'Refinement Menu'": "'Menú de Refinado'",
+  "`Refines Ore into Alpha Matter.`": "`Refina el Mineral en Materia Alfa.`",
+  "'Cooldown'": "'Enfriamiento'",
+  "`Equipment is on cooldown. Return tomorrow.`": "`El equipo se está enfriando. Vuelve mañana.`",
   "$keep": [
     "kW"
   ]

@@ -5,6 +5,7 @@
   "'JOURNAL',": "'DIARIO',",
   "'Settings'": "'Ajustes'",
   "$keep": [
-    "Structs"
+    "Structs",
+    "Fleet"
   ]
 }
